@@ -1,0 +1,52 @@
+{
+  "info": {
+    "name": "GlobalCommerce Enterprise Platform",
+    "description": "Exam demonstration collection for authentication, marketplace, inventory, orders, logistics, forecasting, and analytics.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {"key": "baseUrl", "value": "http://localhost:8000/api/v1"},
+    {"key": "token", "value": ""},
+    {"key": "customerId", "value": ""},
+    {"key": "productId", "value": ""},
+    {"key": "orderId", "value": ""},
+    {"key": "shipmentId", "value": ""}
+  ],
+  "item": [
+    {
+      "name": "01 Authentication",
+      "item": [{
+        "name": "Administrator login",
+        "event": [{"listen": "test", "script": {"exec": ["const body = pm.response.json();", "pm.collectionVariables.set('token', body.access_token);", "pm.test('Token issued', () => pm.expect(body.access_token).to.be.ok);"]}}],
+        "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/x-www-form-urlencoded"}], "body": {"mode": "urlencoded", "urlencoded": [{"key": "username", "value": "admin@globalcommerce.local"}, {"key": "password", "value": "Admin123!"}]}, "url": "{{baseUrl}}/auth/token"}
+      }]
+    },
+    {
+      "name": "02 Marketplace and catalogue",
+      "item": [
+        {"name": "List merchants", "request": {"method": "GET", "header": [{"key": "Authorization", "value": "Bearer {{token}}"}], "url": "{{baseUrl}}/marketplace/merchants"}},
+        {"name": "List customers", "event": [{"listen": "test", "script": {"exec": ["const rows=pm.response.json(); if(rows.length) pm.collectionVariables.set('customerId', rows[0].id);"]}}], "request": {"method": "GET", "header": [{"key": "Authorization", "value": "Bearer {{token}}"}], "url": "{{baseUrl}}/customers"}},
+        {"name": "List products", "event": [{"listen": "test", "script": {"exec": ["const rows=pm.response.json(); if(rows.length) pm.collectionVariables.set('productId', rows[0].id);"]}}], "request": {"method": "GET", "header": [{"key": "Authorization", "value": "Bearer {{token}}"}], "url": "{{baseUrl}}/catalog/products"}}
+      ]
+    },
+    {
+      "name": "03 International order",
+      "item": [{
+        "name": "Create cross-border order",
+        "event": [{"listen": "test", "script": {"exec": ["const body=pm.response.json(); pm.collectionVariables.set('orderId', body.id); pm.collectionVariables.set('shipmentId', body.shipment.id);", "pm.test('Order confirmed', () => pm.expect(body.status).to.eql('confirmed'));"]}}],
+        "request": {"method": "POST", "header": [{"key": "Authorization", "value": "Bearer {{token}}"}, {"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\n  \"customer_id\": \"{{customerId}}\",\n  \"destination_country\": \"GB\",\n  \"currency\": \"GBP\",\n  \"idempotency_key\": \"postman-demo-{{$timestamp}}\",\n  \"items\": [{\"product_id\": \"{{productId}}\", \"quantity\": 2}]\n}"}, "url": "{{baseUrl}}/orders"}
+      }]
+    },
+    {
+      "name": "04 Logistics",
+      "item": [{"name": "Advance shipment", "request": {"method": "POST", "header": [{"key": "Authorization", "value": "Bearer {{token}}"}, {"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\"status\":\"in_transit\",\"location\":\"Dubai export gateway\",\"note\":\"Shipment released to simulated carrier.\"}"}, "url": "{{baseUrl}}/shipments/{{shipmentId}}/advance"}}]
+    },
+    {
+      "name": "05 Forecast and analytics",
+      "item": [
+        {"name": "Run seven-day forecast", "request": {"method": "POST", "header": [{"key": "Authorization", "value": "Bearer {{token}}"}, {"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\"horizon_days\":7}"}, "url": "{{baseUrl}}/forecast/run"}},
+        {"name": "Executive dashboard", "request": {"method": "GET", "header": [{"key": "Authorization", "value": "Bearer {{token}}"}], "url": "{{baseUrl}}/dashboard/summary"}}
+      ]
+    }
+  ]
+}

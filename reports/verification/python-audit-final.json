@@ -1,0 +1,309 @@
+{
+  "checked_at": "2026-09-06T15:44:05.676315+00:00",
+  "auditor": "PyPI release JSON vulnerability metadata",
+  "scope": "All installed distributions in running API container, including pip. Not an operating-system scan or penetration test.",
+  "dependencies": [
+    {
+      "name": "pydantic_core",
+      "version": "2.46.5",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/pydantic_core/2.46.5/json"
+    },
+    {
+      "name": "pandas",
+      "version": "2.2.3",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/pandas/2.2.3/json"
+    },
+    {
+      "name": "redis",
+      "version": "5.2.1",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/redis/5.2.1/json"
+    },
+    {
+      "name": "pydantic-settings",
+      "version": "2.7.1",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/pydantic-settings/2.7.1/json"
+    },
+    {
+      "name": "pytz",
+      "version": "2026.3.post1",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/pytz/2026.3.post1/json"
+    },
+    {
+      "name": "numpy",
+      "version": "2.2.3",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/numpy/2.2.3/json"
+    },
+    {
+      "name": "Pygments",
+      "version": "2.21.0",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/Pygments/2.21.0/json"
+    },
+    {
+      "name": "psycopg",
+      "version": "3.2.5",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/psycopg/3.2.5/json"
+    },
+    {
+      "name": "pytest-cov",
+      "version": "6.0.0",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/pytest-cov/6.0.0/json"
+    },
+    {
+      "name": "psycopg-binary",
+      "version": "3.2.5",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/psycopg-binary/3.2.5/json"
+    },
+    {
+      "name": "python-multipart",
+      "version": "0.0.32",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/python-multipart/0.0.32/json"
+    },
+    {
+      "name": "python-dateutil",
+      "version": "2.9.0.post0",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/python-dateutil/2.9.0.post0/json"
+    },
+    {
+      "name": "click",
+      "version": "8.5.0",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/click/8.5.0/json"
+    },
+    {
+      "name": "scikit-learn",
+      "version": "1.6.1",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/scikit-learn/1.6.1/json"
+    },
+    {
+      "name": "SQLAlchemy",
+      "version": "2.0.38",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/SQLAlchemy/2.0.38/json"
+    },
+    {
+      "name": "joblib",
+      "version": "1.6.0",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/joblib/1.6.0/json"
+    },
+    {
+      "name": "anyio",
+      "version": "4.15.1",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/anyio/4.15.1/json"
+    },
+    {
+      "name": "greenlet",
+      "version": "3.5.5",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/greenlet/3.5.5/json"
+    },
+    {
+      "name": "fastapi",
+      "version": "0.141.1",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/fastapi/0.141.1/json"
+    },
+    {
+      "name": "typing-inspection",
+      "version": "0.4.4",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/typing-inspection/0.4.4/json"
+    },
+    {
+      "name": "pluggy",
+      "version": "1.6.0",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/pluggy/1.6.0/json"
+    },
+    {
+      "name": "pydantic",
+      "version": "2.13.5",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/pydantic/2.13.5/json"
+    },
+    {
+      "name": "coverage",
+      "version": "7.16.0",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/coverage/7.16.0/json"
+    },
+    {
+      "name": "starlette",
+      "version": "1.6.0",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/starlette/1.6.0/json"
+    },
+    {
+      "name": "httpcore",
+      "version": "1.0.9",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/httpcore/1.0.9/json"
+    },
+    {
+      "name": "packaging",
+      "version": "26.3",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/packaging/26.3/json"
+    },
+    {
+      "name": "annotated-doc",
+      "version": "0.0.5",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/annotated-doc/0.0.5/json"
+    },
+    {
+      "name": "prometheus_client",
+      "version": "0.21.1",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/prometheus_client/0.21.1/json"
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/typing_extensions/4.16.0/json"
+    },
+    {
+      "name": "pycparser",
+      "version": "3.0",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/pycparser/3.0/json"
+    },
+    {
+      "name": "certifi",
+      "version": "2026.7.22",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/certifi/2026.7.22/json"
+    },
+    {
+      "name": "tzdata",
+      "version": "2026.3",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/tzdata/2026.3/json"
+    },
+    {
+      "name": "python-dotenv",
+      "version": "1.2.3",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/python-dotenv/1.2.3/json"
+    },
+    {
+      "name": "cffi",
+      "version": "2.1.1",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/cffi/2.1.1/json"
+    },
+    {
+      "name": "iniconfig",
+      "version": "2.3.0",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/iniconfig/2.3.0/json"
+    },
+    {
+      "name": "pytest",
+      "version": "9.1.1",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/pytest/9.1.1/json"
+    },
+    {
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/annotated-types/0.8.0/json"
+    },
+    {
+      "name": "argon2-cffi-bindings",
+      "version": "26.1.0",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/argon2-cffi-bindings/26.1.0/json"
+    },
+    {
+      "name": "pip",
+      "version": "26.2.1",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/pip/26.2.1/json"
+    },
+    {
+      "name": "uvicorn",
+      "version": "0.34.0",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/uvicorn/0.34.0/json"
+    },
+    {
+      "name": "argon2-cffi",
+      "version": "23.1.0",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/argon2-cffi/23.1.0/json"
+    },
+    {
+      "name": "six",
+      "version": "1.17.0",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/six/1.17.0/json"
+    },
+    {
+      "name": "httpx",
+      "version": "0.28.1",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/httpx/0.28.1/json"
+    },
+    {
+      "name": "PyJWT",
+      "version": "2.13.0",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/PyJWT/2.13.0/json"
+    },
+    {
+      "name": "pwdlib",
+      "version": "0.2.1",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/pwdlib/0.2.1/json"
+    },
+    {
+      "name": "threadpoolctl",
+      "version": "3.6.0",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/threadpoolctl/3.6.0/json"
+    },
+    {
+      "name": "idna",
+      "version": "3.19",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/idna/3.19/json"
+    },
+    {
+      "name": "scipy",
+      "version": "1.18.1",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/scipy/1.18.1/json"
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/h11/0.16.0/json"
+    },
+    {
+      "name": "cloudpickle",
+      "version": "3.1.2",
+      "vulns": [],
+      "source": "https://pypi.org/pypi/cloudpickle/3.1.2/json"
+    }
+  ],
+  "errors": 0,
+  "findings": 0
+}

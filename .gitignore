@@ -1,0 +1,16 @@
+.env
+.backups/
+*.dump
+*.tar
+.venv/
+__pycache__/
+*.py[cod]
+*.db
+.pytest_cache/
+.coverage
+htmlcov/
+frontend/node_modules/
+frontend/.next/
+frontend/dist/
+frontend/.wrangler/
+reports/generated/

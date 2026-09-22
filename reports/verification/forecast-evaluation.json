@@ -1,0 +1,1478 @@
+{
+  "generated_at": "2026-09-06T09:33:57.478238+00:00",
+  "source": "Isolated deterministic synthetic seed; not live business accuracy",
+  "forecast_rows": 63,
+  "recommendations": 9,
+  "series": [
+    {
+      "product_id": "f869366a-4ffa-4e98-ae65-96a512d2266a",
+      "warehouse_id": "5899f489-1e0c-4963-a379-81ea66321bcd",
+      "series": "NT-NOISE-01 / DXB-01",
+      "observations": 120,
+      "training_days": 96,
+      "test_days": 24,
+      "train_end": "2026-08-13",
+      "test_start": "2026-08-14",
+      "test_end": "2026-09-06",
+      "stale_days": 0,
+      "mae": 1.287,
+      "rmse": 1.453,
+      "baseline_mae": 1.5,
+      "selected_model": "RandomForest",
+      "approximate_error_width": 2.503,
+      "holdout": [
+        {
+          "date": "2026-08-14",
+          "actual": 7,
+          "model": 5.19,
+          "baseline": 4
+        },
+        {
+          "date": "2026-08-15",
+          "actual": 6,
+          "model": 5.28,
+          "baseline": 4
+        },
+        {
+          "date": "2026-08-16",
+          "actual": 9,
+          "model": 6.99,
+          "baseline": 8
+        },
+        {
+          "date": "2026-08-17",
+          "actual": 10,
+          "model": 9.26,
+          "baseline": 10
+        },
+        {
+          "date": "2026-08-18",
+          "actual": 8,
+          "model": 9.46,
+          "baseline": 9
+        },
+        {
+          "date": "2026-08-19",
+          "actual": 9,
+          "model": 7.47,
+          "baseline": 7
+        },
+        {
+          "date": "2026-08-20",
+          "actual": 7,
+          "model": 5.23,
+          "baseline": 6
+        },
+        {
+          "date": "2026-08-21",
+          "actual": 6,
+          "model": 5.02,
+          "baseline": 4
+        },
+        {
+          "date": "2026-08-22",
+          "actual": 5,
+          "model": 5.42,
+          "baseline": 4
+        },
+        {
+          "date": "2026-08-23",
+          "actual": 8,
+          "model": 7.38,
+          "baseline": 8
+        },
+        {
+          "date": "2026-08-24",
+          "actual": 8,
+          "model": 9.37,
+          "baseline": 10
+        },
+        {
+          "date": "2026-08-25",
+          "actual": 10,
+          "model": 9.24,
+          "baseline": 9
+        },
+        {
+          "date": "2026-08-26",
+          "actual": 9,
+          "model": 7.48,
+          "baseline": 7
+        },
+        {
+          "date": "2026-08-27",
+          "actual": 8,
+          "model": 5.33,
+          "baseline": 6
+        },
+        {
+          "date": "2026-08-28",
+          "actual": 7,
+          "model": 4.73,
+          "baseline": 4
+        },
+        {
+          "date": "2026-08-29",
+          "actual": 5,
+          "model": 5.58,
+          "baseline": 4
+        },
+        {
+          "date": "2026-08-30",
+          "actual": 8,
+          "model": 6.83,
+          "baseline": 8
+        },
+        {
+          "date": "2026-08-31",
+          "actual": 9,
+          "model": 9.51,
+          "baseline": 10
+        },
+        {
+          "date": "2026-09-01",
+          "actual": 11,
+          "model": 9.54,
+          "baseline": 9
+        },
+        {
+          "date": "2026-09-02",
+          "actual": 10,
+          "model": 7.46,
+          "baseline": 7
+        },
+        {
+          "date": "2026-09-03",
+          "actual": 6,
+          "model": 5.6,
+          "baseline": 6
+        },
+        {
+          "date": "2026-09-04",
+          "actual": 6,
+          "model": 4.72,
+          "baseline": 4
+        },
+        {
+          "date": "2026-09-05",
+          "actual": 7,
+          "model": 5.1,
+          "baseline": 4
+        },
+        {
+          "date": "2026-09-06",
+          "actual": 7,
+          "model": 7.38,
+          "baseline": 8
+        }
+      ]
+    },
+    {
+      "product_id": "f869366a-4ffa-4e98-ae65-96a512d2266a",
+      "warehouse_id": "0ed88109-29f0-4bab-8ceb-6aedff711e5b",
+      "series": "NT-NOISE-01 / LON-01",
+      "observations": 120,
+      "training_days": 96,
+      "test_days": 24,
+      "train_end": "2026-08-13",
+      "test_start": "2026-08-14",
+      "test_end": "2026-09-06",
+      "stale_days": 0,
+      "mae": 1.173,
+      "rmse": 1.6,
+      "baseline_mae": 1.042,
+      "selected_model": "Seasonal naive",
+      "approximate_error_width": 2.899,
+      "holdout": [
+        {
+          "date": "2026-08-14",
+          "actual": 6,
+          "model": 8.02,
+          "baseline": 8
+        },
+        {
+          "date": "2026-08-15",
+          "actual": 7,
+          "model": 7.1,
+          "baseline": 6
+        },
+        {
+          "date": "2026-08-16",
+          "actual": 7,
+          "model": 8.75,
+          "baseline": 9
+        },
+        {
+          "date": "2026-08-17",
+          "actual": 10,
+          "model": 9.59,
+          "baseline": 10
+        },
+        {
+          "date": "2026-08-18",
+          "actual": 12,
+          "model": 9.61,
+          "baseline": 10
+        },
+        {
+          "date": "2026-08-19",
+          "actual": 10,
+          "model": 9.49,
+          "baseline": 11
+        },
+        {
+          "date": "2026-08-20",
+          "actual": 8,
+          "model": 8.14,
+          "baseline": 9
+        },
+        {
+          "date": "2026-08-21",
+          "actual": 7,
+          "model": 8.88,
+          "baseline": 8
+        },
+        {
+          "date": "2026-08-22",
+          "actual": 5,
+          "model": 7.81,
+          "baseline": 6
+        },
+        {
+          "date": "2026-08-23",
+          "actual": 9,
+          "model": 8.73,
+          "baseline": 9
+        },
+        {
+          "date": "2026-08-24",
+          "actual": 10,
+          "model": 9.56,
+          "baseline": 10
+        },
+        {
+          "date": "2026-08-25",
+          "actual": 12,
+          "model": 9.61,
+          "baseline": 10
+        },
+        {
+          "date": "2026-08-26",
+          "actual": 9,
+          "model": 9.76,
+          "baseline": 11
+        },
+        {
+          "date": "2026-08-27",
+          "actual": 9,
+          "model": 8.89,
+          "baseline": 9
+        },
+        {
+          "date": "2026-08-28",
+          "actual": 5,
+          "model": 8.91,
+          "baseline": 8
+        },
+        {
+          "date": "2026-08-29",
+          "actual": 6,
+          "model": 7.83,
+          "baseline": 6
+        },
+        {
+          "date": "2026-08-30",
+          "actual": 9,
+          "model": 8.73,
+          "baseline": 9
+        },
+        {
+          "date": "2026-08-31",
+          "actual": 11,
+          "model": 9.56,
+          "baseline": 10
+        },
+        {
+          "date": "2026-09-01",
+          "actual": 10,
+          "model": 9.61,
+          "baseline": 10
+        },
+        {
+          "date": "2026-09-02",
+          "actual": 9,
+          "model": 9.4,
+          "baseline": 11
+        },
+        {
+          "date": "2026-09-03",
+          "actual": 9,
+          "model": 8.9,
+          "baseline": 9
+        },
+        {
+          "date": "2026-09-04",
+          "actual": 6,
+          "model": 8.91,
+          "baseline": 8
+        },
+        {
+          "date": "2026-09-05",
+          "actual": 8,
+          "model": 8.65,
+          "baseline": 6
+        },
+        {
+          "date": "2026-09-06",
+          "actual": 9,
+          "model": 8.78,
+          "baseline": 9
+        }
+      ]
+    },
+    {
+      "product_id": "f869366a-4ffa-4e98-ae65-96a512d2266a",
+      "warehouse_id": "ef32df4b-7d4f-4d38-9be7-83fc0490662c",
+      "series": "NT-NOISE-01 / KHI-01",
+      "observations": 120,
+      "training_days": 96,
+      "test_days": 24,
+      "train_end": "2026-08-13",
+      "test_start": "2026-08-14",
+      "test_end": "2026-09-06",
+      "stale_days": 0,
+      "mae": 1.331,
+      "rmse": 1.616,
+      "baseline_mae": 1.458,
+      "selected_model": "RandomForest",
+      "approximate_error_width": 2.722,
+      "holdout": [
+        {
+          "date": "2026-08-14",
+          "actual": 6,
+          "model": 8.37,
+          "baseline": 8
+        },
+        {
+          "date": "2026-08-15",
+          "actual": 9,
+          "model": 8.99,
+          "baseline": 9
+        },
+        {
+          "date": "2026-08-16",
+          "actual": 9,
+          "model": 9.05,
+          "baseline": 9
+        },
+        {
+          "date": "2026-08-17",
+          "actual": 11,
+          "model": 11.25,
+          "baseline": 12
+        },
+        {
+          "date": "2026-08-18",
+          "actual": 13,
+          "model": 10.88,
+          "baseline": 10
+        },
+        {
+          "date": "2026-08-19",
+          "actual": 10,
+          "model": 10.84,
+          "baseline": 11
+        },
+        {
+          "date": "2026-08-20",
+          "actual": 7,
+          "model": 9.78,
+          "baseline": 10
+        },
+        {
+          "date": "2026-08-21",
+          "actual": 6,
+          "model": 8.37,
+          "baseline": 8
+        },
+        {
+          "date": "2026-08-22",
+          "actual": 7,
+          "model": 8.99,
+          "baseline": 9
+        },
+        {
+          "date": "2026-08-23",
+          "actual": 11,
+          "model": 9.03,
+          "baseline": 9
+        },
+        {
+          "date": "2026-08-24",
+          "actual": 13,
+          "model": 11.16,
+          "baseline": 12
+        },
+        {
+          "date": "2026-08-25",
+          "actual": 11,
+          "model": 11.07,
+          "baseline": 10
+        },
+        {
+          "date": "2026-08-26",
+          "actual": 11,
+          "model": 10.86,
+          "baseline": 11
+        },
+        {
+          "date": "2026-08-27",
+          "actual": 8,
+          "model": 9.79,
+          "baseline": 10
+        },
+        {
+          "date": "2026-08-28",
+          "actual": 9,
+          "model": 8.37,
+          "baseline": 8
+        },
+        {
+          "date": "2026-08-29",
+          "actual": 8,
+          "model": 8.99,
+          "baseline": 9
+        },
+        {
+          "date": "2026-08-30",
+          "actual": 11,
+          "model": 9.03,
+          "baseline": 9
+        },
+        {
+          "date": "2026-08-31",
+          "actual": 10,
+          "model": 11.2,
+          "baseline": 12
+        },
+        {
+          "date": "2026-09-01",
+          "actual": 14,
+          "model": 10.9,
+          "baseline": 10
+        },
+        {
+          "date": "2026-09-02",
+          "actual": 10,
+          "model": 10.95,
+          "baseline": 11
+        },
+        {
+          "date": "2026-09-03",
+          "actual": 10,
+          "model": 9.79,
+          "baseline": 10
+        },
+        {
+          "date": "2026-09-04",
+          "actual": 7,
+          "model": 8.37,
+          "baseline": 8
+        },
+        {
+          "date": "2026-09-05",
+          "actual": 7,
+          "model": 8.99,
+          "baseline": 9
+        },
+        {
+          "date": "2026-09-06",
+          "actual": 10,
+          "model": 9.03,
+          "baseline": 9
+        }
+      ]
+    },
+    {
+      "product_id": "a7cfcac4-db74-4a92-96e0-2db0a3cc0a6d",
+      "warehouse_id": "5899f489-1e0c-4963-a379-81ea66321bcd",
+      "series": "NT-WATCH-02 / DXB-01",
+      "observations": 120,
+      "training_days": 96,
+      "test_days": 24,
+      "train_end": "2026-08-13",
+      "test_start": "2026-08-14",
+      "test_end": "2026-09-06",
+      "stale_days": 0,
+      "mae": 1.05,
+      "rmse": 1.353,
+      "baseline_mae": 0.875,
+      "selected_model": "Seasonal naive",
+      "approximate_error_width": 2.494,
+      "holdout": [
+        {
+          "date": "2026-08-14",
+          "actual": 9,
+          "model": 8.89,
+          "baseline": 8
+        },
+        {
+          "date": "2026-08-15",
+          "actual": 8,
+          "model": 9.47,
+          "baseline": 9
+        },
+        {
+          "date": "2026-08-16",
+          "actual": 10,
+          "model": 10.09,
+          "baseline": 11
+        },
+        {
+          "date": "2026-08-17",
+          "actual": 11,
+          "model": 10.52,
+          "baseline": 11
+        },
+        {
+          "date": "2026-08-18",
+          "actual": 11,
+          "model": 10.5,
+          "baseline": 11
+        },
+        {
+          "date": "2026-08-19",
+          "actual": 10,
+          "model": 10.07,
+          "baseline": 10
+        },
+        {
+          "date": "2026-08-20",
+          "actual": 8,
+          "model": 9.64,
+          "baseline": 9
+        },
+        {
+          "date": "2026-08-21",
+          "actual": 7,
+          "model": 9.51,
+          "baseline": 8
+        },
+        {
+          "date": "2026-08-22",
+          "actual": 9,
+          "model": 9.46,
+          "baseline": 9
+        },
+        {
+          "date": "2026-08-23",
+          "actual": 9,
+          "model": 9.76,
+          "baseline": 11
+        },
+        {
+          "date": "2026-08-24",
+          "actual": 11,
+          "model": 10.62,
+          "baseline": 11
+        },
+        {
+          "date": "2026-08-25",
+          "actual": 13,
+          "model": 10.7,
+          "baseline": 11
+        },
+        {
+          "date": "2026-08-26",
+          "actual": 12,
+          "model": 10.1,
+          "baseline": 10
+        },
+        {
+          "date": "2026-08-27",
+          "actual": 8,
+          "model": 9.65,
+          "baseline": 9
+        },
+        {
+          "date": "2026-08-28",
+          "actual": 8,
+          "model": 9.62,
+          "baseline": 8
+        },
+        {
+          "date": "2026-08-29",
+          "actual": 9,
+          "model": 9.55,
+          "baseline": 9
+        },
+        {
+          "date": "2026-08-30",
+          "actual": 10,
+          "model": 9.62,
+          "baseline": 11
+        },
+        {
+          "date": "2026-08-31",
+          "actual": 11,
+          "model": 10.62,
+          "baseline": 11
+        },
+        {
+          "date": "2026-09-01",
+          "actual": 12,
+          "model": 10.7,
+          "baseline": 11
+        },
+        {
+          "date": "2026-09-02",
+          "actual": 13,
+          "model": 10.1,
+          "baseline": 10
+        },
+        {
+          "date": "2026-09-03",
+          "actual": 10,
+          "model": 9.62,
+          "baseline": 9
+        },
+        {
+          "date": "2026-09-04",
+          "actual": 9,
+          "model": 9.61,
+          "baseline": 8
+        },
+        {
+          "date": "2026-09-05",
+          "actual": 10,
+          "model": 9.64,
+          "baseline": 9
+        },
+        {
+          "date": "2026-09-06",
+          "actual": 12,
+          "model": 9.62,
+          "baseline": 11
+        }
+      ]
+    },
+    {
+      "product_id": "a7cfcac4-db74-4a92-96e0-2db0a3cc0a6d",
+      "warehouse_id": "0ed88109-29f0-4bab-8ceb-6aedff711e5b",
+      "series": "NT-WATCH-02 / LON-01",
+      "observations": 120,
+      "training_days": 96,
+      "test_days": 24,
+      "train_end": "2026-08-13",
+      "test_start": "2026-08-14",
+      "test_end": "2026-09-06",
+      "stale_days": 0,
+      "mae": 1.199,
+      "rmse": 1.511,
+      "baseline_mae": 1.125,
+      "selected_model": "Seasonal naive",
+      "approximate_error_width": 2.698,
+      "holdout": [
+        {
+          "date": "2026-08-14",
+          "actual": 9,
+          "model": 10.39,
+          "baseline": 10
+        },
+        {
+          "date": "2026-08-15",
+          "actual": 9,
+          "model": 10.46,
+          "baseline": 10
+        },
+        {
+          "date": "2026-08-16",
+          "actual": 11,
+          "model": 12.13,
+          "baseline": 11
+        },
+        {
+          "date": "2026-08-17",
+          "actual": 14,
+          "model": 13.56,
+          "baseline": 13
+        },
+        {
+          "date": "2026-08-18",
+          "actual": 13,
+          "model": 13.68,
+          "baseline": 15
+        },
+        {
+          "date": "2026-08-19",
+          "actual": 13,
+          "model": 12.67,
+          "baseline": 11
+        },
+        {
+          "date": "2026-08-20",
+          "actual": 11,
+          "model": 11.31,
+          "baseline": 11
+        },
+        {
+          "date": "2026-08-21",
+          "actual": 8,
+          "model": 10.73,
+          "baseline": 10
+        },
+        {
+          "date": "2026-08-22",
+          "actual": 11,
+          "model": 10.76,
+          "baseline": 10
+        },
+        {
+          "date": "2026-08-23",
+          "actual": 10,
+          "model": 11.74,
+          "baseline": 11
+        },
+        {
+          "date": "2026-08-24",
+          "actual": 13,
+          "model": 13.53,
+          "baseline": 13
+        },
+        {
+          "date": "2026-08-25",
+          "actual": 14,
+          "model": 13.7,
+          "baseline": 15
+        },
+        {
+          "date": "2026-08-26",
+          "actual": 12,
+          "model": 11.94,
+          "baseline": 11
+        },
+        {
+          "date": "2026-08-27",
+          "actual": 9,
+          "model": 11.51,
+          "baseline": 11
+        },
+        {
+          "date": "2026-08-28",
+          "actual": 10,
+          "model": 11.39,
+          "baseline": 10
+        },
+        {
+          "date": "2026-08-29",
+          "actual": 9,
+          "model": 11.35,
+          "baseline": 10
+        },
+        {
+          "date": "2026-08-30",
+          "actual": 11,
+          "model": 12.22,
+          "baseline": 11
+        },
+        {
+          "date": "2026-08-31",
+          "actual": 14,
+          "model": 13.56,
+          "baseline": 13
+        },
+        {
+          "date": "2026-09-01",
+          "actual": 13,
+          "model": 13.7,
+          "baseline": 15
+        },
+        {
+          "date": "2026-09-02",
+          "actual": 14,
+          "model": 12.64,
+          "baseline": 11
+        },
+        {
+          "date": "2026-09-03",
+          "actual": 11,
+          "model": 11.63,
+          "baseline": 11
+        },
+        {
+          "date": "2026-09-04",
+          "actual": 9,
+          "model": 11.51,
+          "baseline": 10
+        },
+        {
+          "date": "2026-09-05",
+          "actual": 8,
+          "model": 11.54,
+          "baseline": 10
+        },
+        {
+          "date": "2026-09-06",
+          "actual": 13,
+          "model": 12.21,
+          "baseline": 11
+        }
+      ]
+    },
+    {
+      "product_id": "a7cfcac4-db74-4a92-96e0-2db0a3cc0a6d",
+      "warehouse_id": "ef32df4b-7d4f-4d38-9be7-83fc0490662c",
+      "series": "NT-WATCH-02 / KHI-01",
+      "observations": 120,
+      "training_days": 96,
+      "test_days": 24,
+      "train_end": "2026-08-13",
+      "test_start": "2026-08-14",
+      "test_end": "2026-09-06",
+      "stale_days": 0,
+      "mae": 1.154,
+      "rmse": 1.387,
+      "baseline_mae": 0.625,
+      "selected_model": "Seasonal naive",
+      "approximate_error_width": 2.55,
+      "holdout": [
+        {
+          "date": "2026-08-14",
+          "actual": 10,
+          "model": 11.15,
+          "baseline": 10
+        },
+        {
+          "date": "2026-08-15",
+          "actual": 12,
+          "model": 11.4,
+          "baseline": 11
+        },
+        {
+          "date": "2026-08-16",
+          "actual": 12,
+          "model": 12.11,
+          "baseline": 12
+        },
+        {
+          "date": "2026-08-17",
+          "actual": 14,
+          "model": 13.62,
+          "baseline": 14
+        },
+        {
+          "date": "2026-08-18",
+          "actual": 15,
+          "model": 13.75,
+          "baseline": 15
+        },
+        {
+          "date": "2026-08-19",
+          "actual": 14,
+          "model": 13.44,
+          "baseline": 14
+        },
+        {
+          "date": "2026-08-20",
+          "actual": 12,
+          "model": 11.59,
+          "baseline": 11
+        },
+        {
+          "date": "2026-08-21",
+          "actual": 9,
+          "model": 11.63,
+          "baseline": 10
+        },
+        {
+          "date": "2026-08-22",
+          "actual": 9,
+          "model": 11.76,
+          "baseline": 11
+        },
+        {
+          "date": "2026-08-23",
+          "actual": 12,
+          "model": 12.38,
+          "baseline": 12
+        },
+        {
+          "date": "2026-08-24",
+          "actual": 15,
+          "model": 13.39,
+          "baseline": 14
+        },
+        {
+          "date": "2026-08-25",
+          "actual": 15,
+          "model": 13.44,
+          "baseline": 15
+        },
+        {
+          "date": "2026-08-26",
+          "actual": 13,
+          "model": 12.98,
+          "baseline": 14
+        },
+        {
+          "date": "2026-08-27",
+          "actual": 10,
+          "model": 11.49,
+          "baseline": 11
+        },
+        {
+          "date": "2026-08-28",
+          "actual": 11,
+          "model": 11.62,
+          "baseline": 10
+        },
+        {
+          "date": "2026-08-29",
+          "actual": 11,
+          "model": 11.78,
+          "baseline": 11
+        },
+        {
+          "date": "2026-08-30",
+          "actual": 14,
+          "model": 12.38,
+          "baseline": 12
+        },
+        {
+          "date": "2026-08-31",
+          "actual": 14,
+          "model": 13.26,
+          "baseline": 14
+        },
+        {
+          "date": "2026-09-01",
+          "actual": 15,
+          "model": 13.2,
+          "baseline": 15
+        },
+        {
+          "date": "2026-09-02",
+          "actual": 12,
+          "model": 13.03,
+          "baseline": 14
+        },
+        {
+          "date": "2026-09-03",
+          "actual": 10,
+          "model": 11.84,
+          "baseline": 11
+        },
+        {
+          "date": "2026-09-04",
+          "actual": 10,
+          "model": 12.0,
+          "baseline": 10
+        },
+        {
+          "date": "2026-09-05",
+          "actual": 10,
+          "model": 12.11,
+          "baseline": 11
+        },
+        {
+          "date": "2026-09-06",
+          "actual": 12,
+          "model": 12.25,
+          "baseline": 12
+        }
+      ]
+    },
+    {
+      "product_id": "ee16dd5b-dba1-44a5-9261-42be09d33000",
+      "warehouse_id": "5899f489-1e0c-4963-a379-81ea66321bcd",
+      "series": "NT-HUB-03 / DXB-01",
+      "observations": 120,
+      "training_days": 96,
+      "test_days": 24,
+      "train_end": "2026-08-13",
+      "test_start": "2026-08-14",
+      "test_end": "2026-09-06",
+      "stale_days": 0,
+      "mae": 1.142,
+      "rmse": 1.426,
+      "baseline_mae": 1.25,
+      "selected_model": "RandomForest",
+      "approximate_error_width": 2.531,
+      "holdout": [
+        {
+          "date": "2026-08-14",
+          "actual": 11,
+          "model": 10.64,
+          "baseline": 10
+        },
+        {
+          "date": "2026-08-15",
+          "actual": 9,
+          "model": 10.93,
+          "baseline": 10
+        },
+        {
+          "date": "2026-08-16",
+          "actual": 13,
+          "model": 12.31,
+          "baseline": 12
+        },
+        {
+          "date": "2026-08-17",
+          "actual": 15,
+          "model": 12.97,
+          "baseline": 13
+        },
+        {
+          "date": "2026-08-18",
+          "actual": 16,
+          "model": 13.85,
+          "baseline": 15
+        },
+        {
+          "date": "2026-08-19",
+          "actual": 13,
+          "model": 13.31,
+          "baseline": 14
+        },
+        {
+          "date": "2026-08-20",
+          "actual": 12,
+          "model": 11.93,
+          "baseline": 11
+        },
+        {
+          "date": "2026-08-21",
+          "actual": 12,
+          "model": 10.61,
+          "baseline": 10
+        },
+        {
+          "date": "2026-08-22",
+          "actual": 13,
+          "model": 10.59,
+          "baseline": 10
+        },
+        {
+          "date": "2026-08-23",
+          "actual": 13,
+          "model": 12.32,
+          "baseline": 12
+        },
+        {
+          "date": "2026-08-24",
+          "actual": 13,
+          "model": 13.05,
+          "baseline": 13
+        },
+        {
+          "date": "2026-08-25",
+          "actual": 15,
+          "model": 13.94,
+          "baseline": 15
+        },
+        {
+          "date": "2026-08-26",
+          "actual": 14,
+          "model": 13.11,
+          "baseline": 14
+        },
+        {
+          "date": "2026-08-27",
+          "actual": 13,
+          "model": 12.42,
+          "baseline": 11
+        },
+        {
+          "date": "2026-08-28",
+          "actual": 12,
+          "model": 11.88,
+          "baseline": 10
+        },
+        {
+          "date": "2026-08-29",
+          "actual": 11,
+          "model": 11.87,
+          "baseline": 10
+        },
+        {
+          "date": "2026-08-30",
+          "actual": 13,
+          "model": 12.37,
+          "baseline": 12
+        },
+        {
+          "date": "2026-08-31",
+          "actual": 15,
+          "model": 12.97,
+          "baseline": 13
+        },
+        {
+          "date": "2026-09-01",
+          "actual": 16,
+          "model": 13.45,
+          "baseline": 15
+        },
+        {
+          "date": "2026-09-02",
+          "actual": 14,
+          "model": 13.1,
+          "baseline": 14
+        },
+        {
+          "date": "2026-09-03",
+          "actual": 13,
+          "model": 12.5,
+          "baseline": 11
+        },
+        {
+          "date": "2026-09-04",
+          "actual": 10,
+          "model": 12.3,
+          "baseline": 10
+        },
+        {
+          "date": "2026-09-05",
+          "actual": 12,
+          "model": 12.28,
+          "baseline": 10
+        },
+        {
+          "date": "2026-09-06",
+          "actual": 15,
+          "model": 12.37,
+          "baseline": 12
+        }
+      ]
+    },
+    {
+      "product_id": "ee16dd5b-dba1-44a5-9261-42be09d33000",
+      "warehouse_id": "0ed88109-29f0-4bab-8ceb-6aedff711e5b",
+      "series": "NT-HUB-03 / LON-01",
+      "observations": 120,
+      "training_days": 96,
+      "test_days": 24,
+      "train_end": "2026-08-13",
+      "test_start": "2026-08-14",
+      "test_end": "2026-09-06",
+      "stale_days": 0,
+      "mae": 1.099,
+      "rmse": 1.355,
+      "baseline_mae": 1.625,
+      "selected_model": "RandomForest",
+      "approximate_error_width": 2.576,
+      "holdout": [
+        {
+          "date": "2026-08-14",
+          "actual": 12,
+          "model": 11.78,
+          "baseline": 10
+        },
+        {
+          "date": "2026-08-15",
+          "actual": 13,
+          "model": 12.39,
+          "baseline": 11
+        },
+        {
+          "date": "2026-08-16",
+          "actual": 15,
+          "model": 13.82,
+          "baseline": 14
+        },
+        {
+          "date": "2026-08-17",
+          "actual": 15,
+          "model": 14.45,
+          "baseline": 14
+        },
+        {
+          "date": "2026-08-18",
+          "actual": 17,
+          "model": 14.36,
+          "baseline": 14
+        },
+        {
+          "date": "2026-08-19",
+          "actual": 15,
+          "model": 14.38,
+          "baseline": 15
+        },
+        {
+          "date": "2026-08-20",
+          "actual": 14,
+          "model": 14.22,
+          "baseline": 14
+        },
+        {
+          "date": "2026-08-21",
+          "actual": 12,
+          "model": 11.9,
+          "baseline": 10
+        },
+        {
+          "date": "2026-08-22",
+          "actual": 12,
+          "model": 12.53,
+          "baseline": 11
+        },
+        {
+          "date": "2026-08-23",
+          "actual": 13,
+          "model": 14.1,
+          "baseline": 14
+        },
+        {
+          "date": "2026-08-24",
+          "actual": 17,
+          "model": 14.42,
+          "baseline": 14
+        },
+        {
+          "date": "2026-08-25",
+          "actual": 15,
+          "model": 14.5,
+          "baseline": 14
+        },
+        {
+          "date": "2026-08-26",
+          "actual": 16,
+          "model": 14.28,
+          "baseline": 15
+        },
+        {
+          "date": "2026-08-27",
+          "actual": 14,
+          "model": 14.21,
+          "baseline": 14
+        },
+        {
+          "date": "2026-08-28",
+          "actual": 13,
+          "model": 12.67,
+          "baseline": 10
+        },
+        {
+          "date": "2026-08-29",
+          "actual": 14,
+          "model": 13.04,
+          "baseline": 11
+        },
+        {
+          "date": "2026-08-30",
+          "actual": 16,
+          "model": 14.1,
+          "baseline": 14
+        },
+        {
+          "date": "2026-08-31",
+          "actual": 17,
+          "model": 14.42,
+          "baseline": 14
+        },
+        {
+          "date": "2026-09-01",
+          "actual": 16,
+          "model": 14.5,
+          "baseline": 14
+        },
+        {
+          "date": "2026-09-02",
+          "actual": 16,
+          "model": 14.4,
+          "baseline": 15
+        },
+        {
+          "date": "2026-09-03",
+          "actual": 12,
+          "model": 14.21,
+          "baseline": 14
+        },
+        {
+          "date": "2026-09-04",
+          "actual": 12,
+          "model": 12.96,
+          "baseline": 10
+        },
+        {
+          "date": "2026-09-05",
+          "actual": 13,
+          "model": 13.68,
+          "baseline": 11
+        },
+        {
+          "date": "2026-09-06",
+          "actual": 15,
+          "model": 14.11,
+          "baseline": 14
+        }
+      ]
+    },
+    {
+      "product_id": "ee16dd5b-dba1-44a5-9261-42be09d33000",
+      "warehouse_id": "ef32df4b-7d4f-4d38-9be7-83fc0490662c",
+      "series": "NT-HUB-03 / KHI-01",
+      "observations": 120,
+      "training_days": 96,
+      "test_days": 24,
+      "train_end": "2026-08-13",
+      "test_start": "2026-08-14",
+      "test_end": "2026-09-06",
+      "stale_days": 0,
+      "mae": 0.903,
+      "rmse": 1.19,
+      "baseline_mae": 1.5,
+      "selected_model": "RandomForest",
+      "approximate_error_width": 2.123,
+      "holdout": [
+        {
+          "date": "2026-08-14",
+          "actual": 12,
+          "model": 12.51,
+          "baseline": 11
+        },
+        {
+          "date": "2026-08-15",
+          "actual": 13,
+          "model": 13.15,
+          "baseline": 14
+        },
+        {
+          "date": "2026-08-16",
+          "actual": 15,
+          "model": 14.76,
+          "baseline": 16
+        },
+        {
+          "date": "2026-08-17",
+          "actual": 16,
+          "model": 16.04,
+          "baseline": 16
+        },
+        {
+          "date": "2026-08-18",
+          "actual": 18,
+          "model": 16.15,
+          "baseline": 16
+        },
+        {
+          "date": "2026-08-19",
+          "actual": 14,
+          "model": 16.15,
+          "baseline": 17
+        },
+        {
+          "date": "2026-08-20",
+          "actual": 12,
+          "model": 12.85,
+          "baseline": 12
+        },
+        {
+          "date": "2026-08-21",
+          "actual": 13,
+          "model": 13.11,
+          "baseline": 11
+        },
+        {
+          "date": "2026-08-22",
+          "actual": 12,
+          "model": 13.16,
+          "baseline": 14
+        },
+        {
+          "date": "2026-08-23",
+          "actual": 14,
+          "model": 14.74,
+          "baseline": 16
+        },
+        {
+          "date": "2026-08-24",
+          "actual": 17,
+          "model": 16.08,
+          "baseline": 16
+        },
+        {
+          "date": "2026-08-25",
+          "actual": 17,
+          "model": 16.09,
+          "baseline": 16
+        },
+        {
+          "date": "2026-08-26",
+          "actual": 15,
+          "model": 16.04,
+          "baseline": 17
+        },
+        {
+          "date": "2026-08-27",
+          "actual": 16,
+          "model": 13.0,
+          "baseline": 12
+        },
+        {
+          "date": "2026-08-28",
+          "actual": 13,
+          "model": 12.9,
+          "baseline": 11
+        },
+        {
+          "date": "2026-08-29",
+          "actual": 13,
+          "model": 13.03,
+          "baseline": 14
+        },
+        {
+          "date": "2026-08-30",
+          "actual": 15,
+          "model": 14.8,
+          "baseline": 16
+        },
+        {
+          "date": "2026-08-31",
+          "actual": 16,
+          "model": 16.02,
+          "baseline": 16
+        },
+        {
+          "date": "2026-09-01",
+          "actual": 18,
+          "model": 16.02,
+          "baseline": 16
+        },
+        {
+          "date": "2026-09-02",
+          "actual": 17,
+          "model": 16.03,
+          "baseline": 17
+        },
+        {
+          "date": "2026-09-03",
+          "actual": 15,
+          "model": 13.07,
+          "baseline": 12
+        },
+        {
+          "date": "2026-09-04",
+          "actual": 14,
+          "model": 12.95,
+          "baseline": 11
+        },
+        {
+          "date": "2026-09-05",
+          "actual": 14,
+          "model": 13.08,
+          "baseline": 14
+        },
+        {
+          "date": "2026-09-06",
+          "actual": 14,
+          "model": 14.8,
+          "baseline": 16
+        }
+      ]
+    }
+  ],
+  "skipped": [],
+  "method": "Chronological 80/20 split; fixed-origin recursive holdout; seasonal-naive baseline. Refit on all history after evaluation.",
+  "limitations": "Simulated/imported daily sales. Missing days mean zero sales. Model selection uses this holdout, so results are not an independent final test. Ranges are illustrative, not calibrated confidence intervals. Stale days are bridged with predictions. Recommendations never place purchase orders automatically."
+}

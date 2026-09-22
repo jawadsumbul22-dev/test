@@ -1,0 +1,82 @@
+{
+  "checked_at": "2026-09-06T15:36:16.096669+00:00",
+  "database": "globalcommerce_test_final_20260906",
+  "engine": "PostgreSQL",
+  "status": "passed",
+  "checks": {
+    "eight_duplicate_requests_one_order": [
+      {
+        "status": 201,
+        "id": "cfa104a2-b3ca-4c16-a139-53d6c651ef0a"
+      },
+      {
+        "status": 201,
+        "id": "cfa104a2-b3ca-4c16-a139-53d6c651ef0a"
+      },
+      {
+        "status": 201,
+        "id": "cfa104a2-b3ca-4c16-a139-53d6c651ef0a"
+      },
+      {
+        "status": 201,
+        "id": "cfa104a2-b3ca-4c16-a139-53d6c651ef0a"
+      },
+      {
+        "status": 201,
+        "id": "cfa104a2-b3ca-4c16-a139-53d6c651ef0a"
+      },
+      {
+        "status": 201,
+        "id": "cfa104a2-b3ca-4c16-a139-53d6c651ef0a"
+      },
+      {
+        "status": 201,
+        "id": "cfa104a2-b3ca-4c16-a139-53d6c651ef0a"
+      },
+      {
+        "status": 201,
+        "id": "cfa104a2-b3ca-4c16-a139-53d6c651ef0a"
+      }
+    ],
+    "competing_orders_no_overselling": [
+      {
+        "status": 201,
+        "id": "d66105d9-0068-46f0-a1d3-c53ade3ae059"
+      },
+      {
+        "status": 201,
+        "id": "e784f3a1-70d0-4a37-9925-5992e82f8f3f"
+      },
+      {
+        "status": 201,
+        "id": "0b19113e-c15c-4b86-8d00-ad85dc6acb25"
+      },
+      {
+        "status": 201,
+        "id": "1fda7cc1-78eb-4c55-bd06-68c529ac67e5"
+      },
+      {
+        "status": 409
+      },
+      {
+        "status": 409
+      },
+      {
+        "status": 409
+      },
+      {
+        "status": 409
+      }
+    ],
+    "six_deliveries_one_stock_deduction": [
+      200,
+      409,
+      409,
+      409,
+      409,
+      409
+    ],
+    "final_on_hand": 8,
+    "final_reserved": 8
+  }
+}

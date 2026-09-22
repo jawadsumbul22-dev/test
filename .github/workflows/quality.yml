@@ -1,0 +1,52 @@
+name: Quality and security
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  backend-tests:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: pytest --cov=app --cov-report=term-missing --cov-report=xml
+
+  frontend-checks:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+      - run: npx tsc --noEmit
+      - run: npm run build
+
+  semgrep:
+    runs-on: ubuntu-latest
+    container: semgrep/semgrep:1.176.1
+    steps:
+      - uses: actions/checkout@v4
+      - run: semgrep scan --config p/python --config p/javascript --metrics off --error backend/app frontend/app
+
+  container-scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t globalcommerce-api:test backend
+      - run: docker save globalcommerce-api:test -o /tmp/globalcommerce-api.tar
+      - run: docker run --rm --cap-drop ALL --security-opt no-new-privileges -v /tmp/globalcommerce-api.tar:/image.tar:ro aquasec/trivy:0.74.0 image --input /image.tar --exit-code 1 --severity CRITICAL,HIGH
+

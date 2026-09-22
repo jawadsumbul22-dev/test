@@ -1,0 +1,6 @@
+node_modules
+.vinext
+.next
+dist
+coverage
+npm-debug.log*
