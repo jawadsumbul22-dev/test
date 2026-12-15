@@ -1,0 +1,58 @@
+GLOBALCOMMERCE - COMPLETE VISUAL EDITION
+Jawad Ahmad | 23 September 2026
+
+OPEN THESE NEW FILES, NOT THE OLDER DECKS
+GlobalCommerce-Complete-Visual-Presentation-Jawad-Ahmad.pptx (editable PowerPoint, with notes)
+GlobalCommerce-Complete-Visual-Presentation-Jawad-Ahmad.pdf (visual backup; double-click to open)
+Visual-Edition-Speaker-Notes.txt (English + Roman Urdu practice)
+Complete-Architecture.png (standalone overview)
+
+PRESENTATION PRACTICE
+31 visual slides. Planned talk time: 18 minutes 25 seconds.
+Keep the slides moving; explain the main point instead of reading every label.
+Practise with a stopwatch and leave time for transitions within the 15-20 minute slot.
+Then demonstrate the running application for about 8 minutes as shown on slide 29.
+For each diagram: identify the actors, follow the arrows, explain the control and give one failure example.
+Use the full-screen Slide Show in PowerPoint. The PDF is a backup if PowerPoint is unavailable.
+Open the app and confirm Docker services before the exam. Do not rebuild during the presentation.
+The existing launcher may still open an older presentation: open this new file directly.
+
+DEMO: ACTION -> VISIBLE RESULT
+1. Record actual product, warehouse, on-hand, reserved and available quantities.
+2. Create a two-unit order. Show order ID, product, quantity, cost breakdown and reservation.
+3. Progress shipment through allowed states. On delivery show stock deduction and payment status.
+4. Use a separate order for cancellation; show the released reservation.
+5. Show forecasting inputs, evaluation and recommendations. Explain simulated history and limits.
+6. Compare business reports with technical monitoring. API requests are not order counts.
+7. Be ready to explain source code, API, SQL, test evidence and repository structure.
+
+HONEST BOUNDARIES
+Saved test evidence is dated 6 September 2026, not a fresh test run today.
+Payment and carrier integrations are simulations. Future architecture is clearly marked as proposed.
+No production-scale benchmark, certification or guaranteed marks is claimed.
+AI assistance must be explained honestly under the examination rules.
+No GitHub upload was made. Upload and verify the required repository yourself before examination.
+The PPTX and PDF were locally checked; native Microsoft PowerPoint playback was not verified here.
+
+MANDATORY DIAGRAM COVERAGE
+D01: slide 3 - Complete enterprise architecture
+D02: slide 4 - High-level solution architecture
+D03: slide 5 - Detailed system architecture
+D04: slide 6 - Marketplace management architecture
+D13: slide 7 - Marketplace onboarding workflow
+D05: slide 8 - Inventory management architecture
+D06: slide 9 - Warehouse management architecture
+D14: slide 11 - Order fulfilment workflow
+D07: slide 12 - Logistics management architecture
+D16: slide 13 - Logistics workflow
+D08: slide 14 - AI demand forecasting architecture
+D15: slide 15 - Demand forecasting workflow
+D09: slide 17 - Enterprise network architecture
+D10: slide 18 - Network flow diagram
+D11: slide 19 - Data flow diagram: Level 0
+D12: slide 20 - Data flow diagram: Level 1
+D17: slide 21 - Database ERD: commerce records
+D17: slide 22 - Database ERD: inventory and planning
+D18: slide 23 - End-to-end sequence: order and delivery
+D18: slide 24 - End-to-end sequence: planning and reports
+SEC: slide 25 - Security architecture and trust boundary

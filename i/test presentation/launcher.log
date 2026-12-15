@@ -100,3 +100,742 @@ Nothing is uploaded. Closing this window does not stop the project.
 2026-09-21T23:09:15  Container globalcommerce-frontend-1 Healthy 
 2026-09-21T23:09:15  Container globalcommerce-redis-1 Healthy 
 2026-09-21T23:09:18 Website ready. Opening your browser.
+2026-09-23T12:03:31 Before exam day: click Prepare / rebuild once and rehearse.
+On exam day: click Start project. No commands needed.
+Docker Desktop must be installed. Keep the original project folder in place.
+Login: admin@globalcommerce.local / Admin123!
+Nothing is uploaded. Closing this window does not stop the project.
+2026-09-23T12:03:35 Starting Docker Desktop. Waiting for its Linux engine...
+2026-09-23T12:03:55 Starting services...
+2026-09-23T12:03:58  Container globalcommerce-api-1 Running 
+2026-09-23T12:03:58  Container globalcommerce-frontend-1 Running 
+2026-09-23T12:03:58  Container globalcommerce-prometheus-1 Running 
+2026-09-23T12:03:58  Container globalcommerce-grafana-1 Running 
+2026-09-23T12:03:58  Container globalcommerce-postgres-1 Running 
+2026-09-23T12:03:58  Container globalcommerce-redis-1 Running 
+2026-09-23T12:03:58  Container globalcommerce-postgres-1 Waiting 
+2026-09-23T12:03:58  Container globalcommerce-redis-1 Waiting 
+2026-09-23T12:03:59  Container globalcommerce-redis-1 Healthy 
+2026-09-23T12:04:07  Container globalcommerce-postgres-1 Healthy 
+2026-09-23T12:04:07  Container globalcommerce-api-1 Waiting 
+2026-09-23T12:04:07  Container globalcommerce-api-1 Waiting 
+2026-09-23T12:04:09  Container globalcommerce-api-1 Healthy 
+2026-09-23T12:04:09  Container globalcommerce-api-1 Healthy 
+2026-09-23T12:04:09  Container globalcommerce-postgres-1 Waiting 
+2026-09-23T12:04:09  Container globalcommerce-redis-1 Waiting 
+2026-09-23T12:04:09  Container globalcommerce-api-1 Waiting 
+2026-09-23T12:04:09  Container globalcommerce-frontend-1 Waiting 
+2026-09-23T12:04:09  Container globalcommerce-prometheus-1 Waiting 
+2026-09-23T12:04:09  Container globalcommerce-grafana-1 Waiting 
+2026-09-23T12:04:10  Container globalcommerce-prometheus-1 Healthy 
+2026-09-23T12:04:10  Container globalcommerce-api-1 Healthy 
+2026-09-23T12:04:10  Container globalcommerce-grafana-1 Healthy 
+2026-09-23T12:04:10  Container globalcommerce-frontend-1 Healthy 
+2026-09-23T12:04:10  Container globalcommerce-redis-1 Healthy 
+2026-09-23T12:04:10  Container globalcommerce-postgres-1 Healthy 
+2026-09-23T12:04:12 Website ready. Opening your browser.
+2026-11-10T12:10:15 Before exam day: click Prepare / rebuild once and rehearse.
+On exam day: click Start project. No commands needed.
+Docker Desktop must be installed. Keep the original project folder in place.
+Login: admin@globalcommerce.local / Admin123!
+Nothing is uploaded. Closing this window does not stop the project.
+2026-11-10T12:10:21 Starting Docker Desktop. Waiting for its Linux engine...
+2026-11-10T12:10:40 Starting services...
+2026-11-10T12:10:43  Container globalcommerce-frontend-1 Running 
+2026-11-10T12:10:43  Container globalcommerce-prometheus-1 Running 
+2026-11-10T12:10:43  Container globalcommerce-grafana-1 Running 
+2026-11-10T12:10:43  Container globalcommerce-postgres-1 Running 
+2026-11-10T12:10:43  Container globalcommerce-redis-1 Running 
+2026-11-10T12:10:43  Container globalcommerce-api-1 Running 
+2026-11-10T12:10:43  Container globalcommerce-postgres-1 Waiting 
+2026-11-10T12:10:43  Container globalcommerce-redis-1 Waiting 
+2026-11-10T12:10:43  Container globalcommerce-redis-1 Healthy 
+2026-11-10T12:10:47  Container globalcommerce-postgres-1 Healthy 
+2026-11-10T12:10:47  Container globalcommerce-api-1 Waiting 
+2026-11-10T12:10:47  Container globalcommerce-api-1 Waiting 
+2026-11-10T12:10:54  Container globalcommerce-api-1 Healthy 
+2026-11-10T12:10:54  Container globalcommerce-api-1 Healthy 
+2026-11-10T12:10:54  Container globalcommerce-frontend-1 Waiting 
+2026-11-10T12:10:54  Container globalcommerce-prometheus-1 Waiting 
+2026-11-10T12:10:54  Container globalcommerce-grafana-1 Waiting 
+2026-11-10T12:10:54  Container globalcommerce-postgres-1 Waiting 
+2026-11-10T12:10:54  Container globalcommerce-redis-1 Waiting 
+2026-11-10T12:10:54  Container globalcommerce-api-1 Waiting 
+2026-11-10T12:10:54  Container globalcommerce-prometheus-1 Healthy 
+2026-11-10T12:10:54  Container globalcommerce-frontend-1 Healthy 
+2026-11-10T12:10:54  Container globalcommerce-postgres-1 Healthy 
+2026-11-10T12:10:54  Container globalcommerce-grafana-1 Healthy 
+2026-11-10T12:10:54  Container globalcommerce-redis-1 Healthy 
+2026-11-10T12:10:54  Container globalcommerce-api-1 Healthy 
+2026-11-10T12:10:57 Website ready. Opening your browser.
+2026-11-12T15:27:51 Before exam day: click Prepare / rebuild once and rehearse.
+On exam day: click Start project. No commands needed.
+Docker Desktop must be installed. Keep the original project folder in place.
+Login: admin@globalcommerce.local / Admin123!
+Nothing is uploaded. Closing this window does not stop the project.
+2026-11-12T15:27:59 ERROR: Project folder not found. Update project-path.txt beside this launcher to the full original project folder.
+2026-11-12T15:28:12 ERROR: Project folder not found. Update project-path.txt beside this launcher to the full original project folder.
+2026-11-12T15:28:21 Before exam day: click Prepare / rebuild once and rehearse.
+On exam day: click Start project. No commands needed.
+Docker Desktop must be installed. Keep the original project folder in place.
+Login: admin@globalcommerce.local / Admin123!
+Nothing is uploaded. Closing this window does not stop the project.
+2026-11-12T15:29:42 ERROR: Project folder not found. Update project-path.txt beside this launcher to the full original project folder.
+2026-11-12T15:29:53 ERROR: Project folder not found. Update project-path.txt beside this launcher to the full original project folder.
+2026-11-12T15:35:19 Before exam day: click Prepare / rebuild once and rehearse.
+On exam day: click Start project. No commands needed.
+Docker Desktop must be installed. Keep the original project folder in place.
+Login: admin@globalcommerce.local / Admin123!
+Nothing is uploaded. Closing this window does not stop the project.
+2026-11-12T15:35:22 ERROR: Project folder not found. Update project-path.txt beside this launcher to the full original project folder.
+2026-11-12T15:39:18 Before exam day: click Prepare / rebuild once and rehearse.
+On exam day: click Start project. No commands needed.
+Docker Desktop must be installed. Keep the original project folder in place.
+Login: admin@globalcommerce.local / Admin123!
+Nothing is uploaded. Closing this window does not stop the project.
+2026-11-12T15:39:22 ERROR: Project folder not found. Update project-path.txt beside this launcher to the full original project folder.
+2026-11-12T15:41:34 Before exam day: click Prepare / rebuild once and rehearse.
+On exam day: click Start project. No commands needed.
+Docker Desktop must be installed. Keep the original project folder in place.
+Login: admin@globalcommerce.local / Admin123!
+Nothing is uploaded. Closing this window does not stop the project.
+2026-11-12T15:41:36 ERROR: Project folder not found. Update project-path.txt beside this launcher to the full original project folder.
+2026-11-12T15:48:31 Before exam day: click Prepare / rebuild once and rehearse.
+On exam day: click Start project. No commands needed.
+Docker Desktop must be installed. Keep the original project folder in place.
+Login: admin@globalcommerce.local / Admin123!
+Nothing is uploaded. Closing this window does not stop the project.
+2026-11-12T15:48:35 ERROR: Project folder not found. Update project-path.txt beside this launcher to the full original project folder.
+2026-11-12T15:53:23 Before exam day: click Prepare / rebuild once and rehearse.
+On exam day: click Start project. No commands needed.
+Docker Desktop must be installed. Keep the original project folder in place.
+Login: admin@globalcommerce.local / Admin123!
+Nothing is uploaded. Closing this window does not stop the project.
+2026-11-12T15:53:24 ERROR: Project folder not found. Update project-path.txt beside this launcher to the full original project folder.
+2026-11-12T15:53:36 ERROR: Project folder not found. Update project-path.txt beside this launcher to the full original project folder.
+2026-11-12T15:54:04 Before exam day: click Prepare / rebuild once and rehearse.
+On exam day: click Start project. No commands needed.
+Docker Desktop must be installed. Keep the original project folder in place.
+Login: admin@globalcommerce.local / Admin123!
+Nothing is uploaded. Closing this window does not stop the project.
+2026-11-12T15:54:05 ERROR: Project folder not found. Update project-path.txt beside this launcher to the full original project folder.
+2026-11-12T15:54:16 ERROR: Project folder not found. Update project-path.txt beside this launcher to the full original project folder.
+2026-11-12T15:54:59 Before exam day: click Prepare / rebuild once and rehearse.
+On exam day: click Start project. No commands needed.
+Docker Desktop must be installed. Keep the original project folder in place.
+Login: admin@globalcommerce.local / Admin123!
+Nothing is uploaded. Closing this window does not stop the project.
+2026-11-12T15:55:01 ERROR: Project folder not found. Update project-path.txt beside this launcher to the full original project folder.
+2026-11-12T15:56:46 Before exam day: click Prepare / rebuild once and rehearse.
+On exam day: click Start project. No commands needed.
+Docker Desktop must be installed. Keep the original project folder in place.
+Login: admin@globalcommerce.local / Admin123!
+Nothing is uploaded. Closing this window does not stop the project.
+2026-11-12T15:56:48 Starting Docker Desktop. Waiting for its Linux engine...
+2026-11-12T15:57:39 Starting services...
+2026-11-12T15:57:40  Container globalcommerce-frontend-1 Running 
+2026-11-12T15:57:40  Container globalcommerce-grafana-1 Running 
+2026-11-12T15:57:40  Container globalcommerce-postgres-1 Running 
+2026-11-12T15:57:40  Container globalcommerce-redis-1 Running 
+2026-11-12T15:57:40  Container globalcommerce-api-1 Running 
+2026-11-12T15:57:40  Container globalcommerce-prometheus-1 Recreate 
+2026-11-12T15:57:42  Container globalcommerce-prometheus-1 Recreated 
+2026-11-12T15:57:42  Container globalcommerce-postgres-1 Waiting 
+2026-11-12T15:57:42  Container globalcommerce-redis-1 Waiting 
+2026-11-12T15:57:43  Container globalcommerce-redis-1 Healthy 
+2026-11-12T15:57:43  Container globalcommerce-postgres-1 Healthy 
+2026-11-12T15:57:43  Container globalcommerce-api-1 Waiting 
+2026-11-12T15:57:43  Container globalcommerce-api-1 Waiting 
+2026-11-12T15:58:07  Container globalcommerce-api-1 Healthy 
+2026-11-12T15:58:07  Container globalcommerce-api-1 Healthy 
+2026-11-12T15:58:07  Container globalcommerce-prometheus-1 Starting 
+2026-11-12T15:58:07 Error response from daemon: ports are not available: exposing port TCP 127.0.0.1:9090 -> 127.0.0.1:0: listen tcp4 127.0.0.1:9090: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+2026-11-12T15:58:07 ERROR: Startup failed. Check Docker Desktop and the messages above.
+2026-11-12T16:01:30 Before exam day: click Prepare / rebuild once and rehearse.
+On exam day: click Start project. No commands needed.
+Docker Desktop must be installed. Keep the original project folder in place.
+Login: admin@globalcommerce.local / Admin123!
+Nothing is uploaded. Closing this window does not stop the project.
+2026-11-12T16:01:40 Building project. Please keep this window open...
+2026-11-12T16:01:41  Image globalcommerce-api Building 
+2026-11-12T16:01:41  Image globalcommerce-frontend Building 
+2026-11-12T16:01:41 #1 [internal] load local bake definitions
+2026-11-12T16:01:41 #1 reading from stdin 1.30kB done
+2026-11-12T16:01:41 #1 DONE 0.0s
+2026-11-12T16:01:43 
+2026-11-12T16:01:43 #2 [api internal] load build definition from Dockerfile
+2026-11-12T16:01:43 #2 transferring dockerfile: 719B 0.0s done
+2026-11-12T16:01:43 #2 DONE 0.1s
+2026-11-12T16:01:43 
+2026-11-12T16:01:43 #3 [frontend internal] load build definition from Dockerfile
+2026-11-12T16:01:43 #3 transferring dockerfile: 468B 0.0s done
+2026-11-12T16:01:43 #3 DONE 0.1s
+2026-11-12T16:01:43 
+2026-11-12T16:01:43 #4 [api internal] load metadata for docker.io/library/python:3.12-slim
+2026-11-12T16:01:49 #4 DONE 5.9s
+2026-11-12T16:01:49 
+2026-11-12T16:01:49 #5 [frontend internal] load metadata for docker.io/library/node:22-alpine
+2026-11-12T16:01:49 #5 DONE 6.0s
+2026-11-12T16:01:49 
+2026-11-12T16:01:49 #6 [api internal] load .dockerignore
+2026-11-12T16:01:49 #6 transferring context: 2B 0.0s done
+2026-11-12T16:01:49 #6 DONE 0.0s
+2026-11-12T16:01:49 
+2026-11-12T16:01:49 #7 [api internal] load build context
+2026-11-12T16:01:49 #7 DONE 0.0s
+2026-11-12T16:01:49 
+2026-11-12T16:01:49 #8 [frontend internal] load .dockerignore
+2026-11-12T16:01:49 #8 transferring context: 96B 0.0s done
+2026-11-12T16:01:49 #8 DONE 0.1s
+2026-11-12T16:01:49 
+2026-11-12T16:01:49 #9 [frontend internal] load build context
+2026-11-12T16:01:49 #9 DONE 0.0s
+2026-11-12T16:01:49 
+2026-11-12T16:01:49 #10 [frontend build 1/6] FROM docker.io/library/node:22-alpine@sha256:1314fb30ec37592d5845e5a160d522c0e680972aa534549940b8d73bde88481a
+2026-11-12T16:01:49 #10 resolve docker.io/library/node:22-alpine@sha256:1314fb30ec37592d5845e5a160d522c0e680972aa534549940b8d73bde88481a
+2026-11-12T16:01:49 #10 ...
+2026-11-12T16:01:49 
+2026-11-12T16:01:49 #7 [api internal] load build context
+2026-11-12T16:01:49 #7 transferring context: 2.81kB 0.0s done
+2026-11-12T16:01:49 #7 DONE 0.1s
+2026-11-12T16:01:49 
+2026-11-12T16:01:49 #10 [frontend build 1/6] FROM docker.io/library/node:22-alpine@sha256:1314fb30ec37592d5845e5a160d522c0e680972aa534549940b8d73bde88481a
+2026-11-12T16:01:49 #10 resolve docker.io/library/node:22-alpine@sha256:1314fb30ec37592d5845e5a160d522c0e680972aa534549940b8d73bde88481a 0.1s done
+2026-11-12T16:01:49 #10 ...
+2026-11-12T16:01:49 
+2026-11-12T16:01:49 #9 [frontend internal] load build context
+2026-11-12T16:01:49 #9 transferring context: 1.94kB 0.0s done
+2026-11-12T16:01:49 #9 DONE 0.2s
+2026-11-12T16:01:50 
+2026-11-12T16:01:50 #11 [api  1/10] FROM docker.io/library/python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b
+2026-11-12T16:01:50 #11 resolve docker.io/library/python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b 0.1s done
+2026-11-12T16:01:50 #11 DONE 0.6s
+2026-11-12T16:01:50 
+2026-11-12T16:01:50 #10 [frontend build 1/6] FROM docker.io/library/node:22-alpine@sha256:1314fb30ec37592d5845e5a160d522c0e680972aa534549940b8d73bde88481a
+2026-11-12T16:01:50 #10 DONE 0.6s
+2026-11-12T16:01:50 
+2026-11-12T16:01:50 #11 [api  1/10] FROM docker.io/library/python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b
+2026-11-12T16:01:50 #11 sha256:05e0eee5572e9c9f50408a2132590133b830a668a1cf2ff2b150f19c57707e2b 0B / 248B 0.2s
+2026-11-12T16:01:50 #11 sha256:68bced9e0afa4479df17c3646e27c7c7e9ce9ba70c0e6c73b6826487b89037d9 0B / 1.29MB 0.2s
+2026-11-12T16:01:50 #11 sha256:2dc99d2d0a39fce31e37615eb4c932e16dcc4c2b0ce9993714280081b5dbe085 0B / 12.12MB 0.2s
+2026-11-12T16:01:50 #11 sha256:37fb86c2a767b88d500c6872195f88078f64765fe0d2f9cc375cc2efbd4c0a41 0B / 29.86MB 0.2s
+2026-11-12T16:01:50 #11 sha256:05e0eee5572e9c9f50408a2132590133b830a668a1cf2ff2b150f19c57707e2b 248B / 248B 0.5s done
+2026-11-12T16:01:51 #11 sha256:68bced9e0afa4479df17c3646e27c7c7e9ce9ba70c0e6c73b6826487b89037d9 1.29MB / 1.29MB 1.7s
+2026-11-12T16:01:51 #11 sha256:68bced9e0afa4479df17c3646e27c7c7e9ce9ba70c0e6c73b6826487b89037d9 1.29MB / 1.29MB 1.7s done
+2026-11-12T16:01:52 #11 sha256:2dc99d2d0a39fce31e37615eb4c932e16dcc4c2b0ce9993714280081b5dbe085 1.05MB / 12.12MB 2.0s
+2026-11-12T16:01:52 #11 sha256:2dc99d2d0a39fce31e37615eb4c932e16dcc4c2b0ce9993714280081b5dbe085 2.10MB / 12.12MB 2.4s
+2026-11-12T16:01:52 #11 sha256:37fb86c2a767b88d500c6872195f88078f64765fe0d2f9cc375cc2efbd4c0a41 2.10MB / 29.86MB 2.7s
+2026-11-12T16:01:53 #11 sha256:2dc99d2d0a39fce31e37615eb4c932e16dcc4c2b0ce9993714280081b5dbe085 3.15MB / 12.12MB 3.0s
+2026-11-12T16:01:53 #11 sha256:2dc99d2d0a39fce31e37615eb4c932e16dcc4c2b0ce9993714280081b5dbe085 4.19MB / 12.12MB 3.5s
+2026-11-12T16:01:53 #11 sha256:37fb86c2a767b88d500c6872195f88078f64765fe0d2f9cc375cc2efbd4c0a41 4.19MB / 29.86MB 3.5s
+2026-11-12T16:01:54 #11 sha256:2dc99d2d0a39fce31e37615eb4c932e16dcc4c2b0ce9993714280081b5dbe085 5.24MB / 12.12MB 4.1s
+2026-11-12T16:01:54 #11 sha256:2dc99d2d0a39fce31e37615eb4c932e16dcc4c2b0ce9993714280081b5dbe085 6.29MB / 12.12MB 4.4s
+2026-11-12T16:01:54 #11 sha256:37fb86c2a767b88d500c6872195f88078f64765fe0d2f9cc375cc2efbd4c0a41 6.29MB / 29.86MB 4.4s
+2026-11-12T16:01:55 #11 sha256:2dc99d2d0a39fce31e37615eb4c932e16dcc4c2b0ce9993714280081b5dbe085 7.34MB / 12.12MB 5.0s
+2026-11-12T16:01:55 #11 sha256:37fb86c2a767b88d500c6872195f88078f64765fe0d2f9cc375cc2efbd4c0a41 8.39MB / 29.86MB 5.4s
+2026-11-12T16:01:55 #11 sha256:2dc99d2d0a39fce31e37615eb4c932e16dcc4c2b0ce9993714280081b5dbe085 8.39MB / 12.12MB 5.6s
+2026-11-12T16:01:56 #11 sha256:2dc99d2d0a39fce31e37615eb4c932e16dcc4c2b0ce9993714280081b5dbe085 9.44MB / 12.12MB 6.2s
+2026-11-12T16:01:56 #11 sha256:37fb86c2a767b88d500c6872195f88078f64765fe0d2f9cc375cc2efbd4c0a41 10.49MB / 29.86MB 6.5s
+2026-11-12T16:01:56 #11 sha256:2dc99d2d0a39fce31e37615eb4c932e16dcc4c2b0ce9993714280081b5dbe085 10.49MB / 12.12MB 6.6s
+2026-11-12T16:01:56 #11 sha256:2dc99d2d0a39fce31e37615eb4c932e16dcc4c2b0ce9993714280081b5dbe085 11.53MB / 12.12MB 6.9s
+2026-11-12T16:01:57 #11 sha256:37fb86c2a767b88d500c6872195f88078f64765fe0d2f9cc375cc2efbd4c0a41 12.58MB / 29.86MB 7.4s
+2026-11-12T16:01:58 #11 sha256:37fb86c2a767b88d500c6872195f88078f64765fe0d2f9cc375cc2efbd4c0a41 14.68MB / 29.86MB 8.0s
+2026-11-12T16:01:59 #11 sha256:37fb86c2a767b88d500c6872195f88078f64765fe0d2f9cc375cc2efbd4c0a41 16.78MB / 29.86MB 8.9s
+2026-11-12T16:01:59 #11 sha256:37fb86c2a767b88d500c6872195f88078f64765fe0d2f9cc375cc2efbd4c0a41 18.87MB / 29.86MB 9.6s
+2026-11-12T16:02:00 #11 ...
+2026-11-12T16:02:00 
+2026-11-12T16:02:00 #10 [frontend build 1/6] FROM docker.io/library/node:22-alpine@sha256:1314fb30ec37592d5845e5a160d522c0e680972aa534549940b8d73bde88481a
+2026-11-12T16:02:00 #10 sha256:177fffbd7f516ce769745a38154a76ab1cc31d9f87f1c4ea5e448f6548fea4c4 443B / 443B 0.4s done
+2026-11-12T16:02:00 #10 sha256:e868d1035e5072f0e369d44b840e8532b9500f7cc74aa8c908ccd2e1b9898eb3 1.26MB / 1.26MB 1.3s done
+2026-11-12T16:02:00 #10 sha256:87aaee1f6667374a3b8e33a252954e01b1fac9749bb0c570022533b9120d13a1 11.53MB / 56.25MB 8.4s
+2026-11-12T16:02:00 #10 sha256:881fc932939efef04ca120ad44bbd2c0917851eb247aa4995428afb1e80ede17 3.85MB / 3.85MB 7.0s done
+2026-11-12T16:02:00 #10 extracting sha256:881fc932939efef04ca120ad44bbd2c0917851eb247aa4995428afb1e80ede17 0.8s done
+2026-11-12T16:02:01 #10 sha256:87aaee1f6667374a3b8e33a252954e01b1fac9749bb0c570022533b9120d13a1 14.68MB / 56.25MB 9.3s
+2026-11-12T16:02:02 #10 sha256:87aaee1f6667374a3b8e33a252954e01b1fac9749bb0c570022533b9120d13a1 17.83MB / 56.25MB 10.5s
+2026-11-12T16:02:03 #10 sha256:87aaee1f6667374a3b8e33a252954e01b1fac9749bb0c570022533b9120d13a1 20.97MB / 56.25MB 11.6s
+2026-11-12T16:02:04 #10 sha256:87aaee1f6667374a3b8e33a252954e01b1fac9749bb0c570022533b9120d13a1 24.12MB / 56.25MB 12.9s
+2026-11-12T16:02:05 #10 sha256:87aaee1f6667374a3b8e33a252954e01b1fac9749bb0c570022533b9120d13a1 27.26MB / 56.25MB 13.8s
+2026-11-12T16:02:06 #10 sha256:87aaee1f6667374a3b8e33a252954e01b1fac9749bb0c570022533b9120d13a1 30.41MB / 56.25MB 14.3s
+2026-11-12T16:02:06 #10 sha256:87aaee1f6667374a3b8e33a252954e01b1fac9749bb0c570022533b9120d13a1 33.55MB / 56.25MB 14.9s
+2026-11-12T16:02:07 #10 sha256:87aaee1f6667374a3b8e33a252954e01b1fac9749bb0c570022533b9120d13a1 36.70MB / 56.25MB 15.3s
+2026-11-12T16:02:08 #10 sha256:87aaee1f6667374a3b8e33a252954e01b1fac9749bb0c570022533b9120d13a1 39.85MB / 56.25MB 16.7s
+2026-11-12T16:02:09 #10 sha256:87aaee1f6667374a3b8e33a252954e01b1fac9749bb0c570022533b9120d13a1 42.99MB / 56.25MB 17.3s
+2026-11-12T16:02:09 #10 sha256:87aaee1f6667374a3b8e33a252954e01b1fac9749bb0c570022533b9120d13a1 46.14MB / 56.25MB 18.0s
+2026-11-12T16:02:10 #10 ...
+2026-11-12T16:02:10 
+2026-11-12T16:02:10 #11 [api  1/10] FROM docker.io/library/python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b
+2026-11-12T16:02:10 #11 sha256:37fb86c2a767b88d500c6872195f88078f64765fe0d2f9cc375cc2efbd4c0a41 29.86MB / 29.86MB 11.9s done
+2026-11-12T16:02:10 #11 extracting sha256:37fb86c2a767b88d500c6872195f88078f64765fe0d2f9cc375cc2efbd4c0a41 5.2s done
+2026-11-12T16:02:10 #11 extracting sha256:68bced9e0afa4479df17c3646e27c7c7e9ce9ba70c0e6c73b6826487b89037d9 0.4s done
+2026-11-12T16:02:10 #11 extracting sha256:2dc99d2d0a39fce31e37615eb4c932e16dcc4c2b0ce9993714280081b5dbe085
+2026-11-12T16:02:10 #11 ...
+2026-11-12T16:02:10 
+2026-11-12T16:02:10 #10 [frontend build 1/6] FROM docker.io/library/node:22-alpine@sha256:1314fb30ec37592d5845e5a160d522c0e680972aa534549940b8d73bde88481a
+2026-11-12T16:02:11 #10 sha256:87aaee1f6667374a3b8e33a252954e01b1fac9749bb0c570022533b9120d13a1 49.28MB / 56.25MB 19.5s
+2026-11-12T16:02:11 #10 ...
+2026-11-12T16:02:11 
+2026-11-12T16:02:11 #11 [api  1/10] FROM docker.io/library/python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b
+2026-11-12T16:02:11 #11 extracting sha256:2dc99d2d0a39fce31e37615eb4c932e16dcc4c2b0ce9993714280081b5dbe085 3.7s done
+2026-11-12T16:02:11 #11 extracting sha256:05e0eee5572e9c9f50408a2132590133b830a668a1cf2ff2b150f19c57707e2b 0.1s done
+2026-11-12T16:02:11 #11 DONE 22.0s
+2026-11-12T16:02:11 
+2026-11-12T16:02:11 #12 [api  2/10] WORKDIR /app
+2026-11-12T16:02:11 #12 DONE 0.1s
+2026-11-12T16:02:11 
+2026-11-12T16:02:11 #10 [frontend build 1/6] FROM docker.io/library/node:22-alpine@sha256:1314fb30ec37592d5845e5a160d522c0e680972aa534549940b8d73bde88481a
+2026-11-12T16:02:11 #10 sha256:87aaee1f6667374a3b8e33a252954e01b1fac9749bb0c570022533b9120d13a1 53.48MB / 56.25MB 20.1s
+2026-11-12T16:02:12 #10 sha256:87aaee1f6667374a3b8e33a252954e01b1fac9749bb0c570022533b9120d13a1 56.25MB / 56.25MB 20.7s done
+2026-11-12T16:02:12 #10 extracting sha256:87aaee1f6667374a3b8e33a252954e01b1fac9749bb0c570022533b9120d13a1
+2026-11-12T16:02:13 #10 ...
+2026-11-12T16:02:13 
+2026-11-12T16:02:13 #13 [api  3/10] RUN useradd --create-home --uid 10001 appuser
+2026-11-12T16:02:13 #13 DONE 2.1s
+2026-11-12T16:02:13 
+2026-11-12T16:02:13 #14 [api  4/10] COPY requirements.txt .
+2026-11-12T16:02:13 #14 DONE 0.2s
+2026-11-12T16:02:13 
+2026-11-12T16:02:13 #10 [frontend build 1/6] FROM docker.io/library/node:22-alpine@sha256:1314fb30ec37592d5845e5a160d522c0e680972aa534549940b8d73bde88481a
+2026-11-12T16:02:16 #10 ...
+2026-11-12T16:02:16 
+2026-11-12T16:02:16 #15 [api  5/10] RUN python -m pip install --no-cache-dir --upgrade pip==26.2.1 && pip install --no-cache-dir -r requirements.txt
+2026-11-12T16:02:17 #15 ...
+2026-11-12T16:02:17 
+2026-11-12T16:02:17 #10 [frontend build 1/6] FROM docker.io/library/node:22-alpine@sha256:1314fb30ec37592d5845e5a160d522c0e680972aa534549940b8d73bde88481a
+2026-11-12T16:02:17 #10 extracting sha256:87aaee1f6667374a3b8e33a252954e01b1fac9749bb0c570022533b9120d13a1 5.3s done
+2026-11-12T16:02:17 #10 DONE 28.3s
+2026-11-12T16:02:18 
+2026-11-12T16:02:18 #10 [frontend build 1/6] FROM docker.io/library/node:22-alpine@sha256:1314fb30ec37592d5845e5a160d522c0e680972aa534549940b8d73bde88481a
+2026-11-12T16:02:18 #10 extracting sha256:e868d1035e5072f0e369d44b840e8532b9500f7cc74aa8c908ccd2e1b9898eb3
+2026-11-12T16:02:18 #10 extracting sha256:e868d1035e5072f0e369d44b840e8532b9500f7cc74aa8c908ccd2e1b9898eb3 0.2s done
+2026-11-12T16:02:18 #10 DONE 28.5s
+2026-11-12T16:02:18 
+2026-11-12T16:02:18 #15 [api  5/10] RUN python -m pip install --no-cache-dir --upgrade pip==26.2.1 && pip install --no-cache-dir -r requirements.txt
+2026-11-12T16:02:18 #15 ...
+2026-11-12T16:02:18 
+2026-11-12T16:02:18 #10 [frontend build 1/6] FROM docker.io/library/node:22-alpine@sha256:1314fb30ec37592d5845e5a160d522c0e680972aa534549940b8d73bde88481a
+2026-11-12T16:02:18 #10 extracting sha256:177fffbd7f516ce769745a38154a76ab1cc31d9f87f1c4ea5e448f6548fea4c4 0.1s done
+2026-11-12T16:02:18 #10 DONE 28.6s
+2026-11-12T16:02:18 
+2026-11-12T16:02:18 #16 [frontend build 2/6] WORKDIR /app
+2026-11-12T16:02:18 #16 DONE 0.5s
+2026-11-12T16:02:18 
+2026-11-12T16:02:18 #15 [api  5/10] RUN python -m pip install --no-cache-dir --upgrade pip==26.2.1 && pip install --no-cache-dir -r requirements.txt
+2026-11-12T16:02:18 #15 ...
+2026-11-12T16:02:18 
+2026-11-12T16:02:18 #17 [frontend build 3/6] COPY package.json package-lock.json ./
+2026-11-12T16:02:18 #17 DONE 0.2s
+2026-11-12T16:02:19 
+2026-11-12T16:02:19 #18 [frontend build 4/6] RUN npm ci
+2026-11-12T16:02:24 #18 ...
+2026-11-12T16:02:24 
+2026-11-12T16:02:24 #15 [api  5/10] RUN python -m pip install --no-cache-dir --upgrade pip==26.2.1 && pip install --no-cache-dir -r requirements.txt
+2026-11-12T16:02:24 #15 5.082 Collecting pip==26.2.1
+2026-11-12T16:02:24 #15 5.868   Downloading pip-26.2.1-py3-none-any.whl.metadata (4.6 kB)
+2026-11-12T16:02:24 #15 6.110 Downloading pip-26.2.1-py3-none-any.whl (1.8 MB)
+2026-11-12T16:02:24 #15 7.343    â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â” 1.8/1.8 MB 2.3 MB/s eta 0:00:00
+2026-11-12T16:02:24 #15 7.385 Installing collected packages: pip
+2026-11-12T16:02:24 #15 7.386   Attempting uninstall: pip
+2026-11-12T16:02:24 #15 7.394     Found existing installation: pip 25.0.1
+2026-11-12T16:02:24 #15 7.479     Uninstalling pip-25.0.1:
+2026-11-12T16:02:24 #15 7.987       Successfully uninstalled pip-25.0.1
+2026-11-12T16:02:24 #15 10.61 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+2026-11-12T16:02:24 #15 10.62 Successfully installed pip-26.2.1
+2026-11-12T16:02:28 #15 14.57 
+2026-11-12T16:02:28 #15 14.57 [notice] A new release of pip is available: 26.2.1 -> 26.3
+2026-11-12T16:02:28 #15 14.57 [notice] To update, run: pip install --upgrade pip
+2026-11-12T16:02:36 #15 22.63 Collecting fastapi==0.141.1 (from -r requirements.txt (line 1))
+2026-11-12T16:02:37 #15 23.30   Downloading fastapi-0.141.1-py3-none-any.whl.metadata (27 kB)
+2026-11-12T16:02:37 #15 23.90 Collecting starlette==1.6.0 (from -r requirements.txt (line 2))
+2026-11-12T16:02:38 #15 24.25   Downloading starlette-1.6.0-py3-none-any.whl.metadata (6.4 kB)
+2026-11-12T16:02:38 #15 24.81 Collecting uvicorn==0.34.0 (from -r requirements.txt (line 3))
+2026-11-12T16:02:39 #15 25.11   Downloading uvicorn-0.34.0-py3-none-any.whl.metadata (6.5 kB)
+2026-11-12T16:02:40 #15 ...
+2026-11-12T16:02:40 
+2026-11-12T16:02:40 #18 [frontend build 4/6] RUN npm ci
+2026-11-12T16:02:40 #18 21.45 npm warn deprecated @esbuild-kit/esm-loader@2.6.5: Merged into tsx: https://tsx.is
+2026-11-12T16:02:43 #18 25.13 npm warn deprecated @esbuild-kit/core-utils@3.3.2: Merged into tsx: https://tsx.is
+2026-11-12T16:02:46 #18 ...
+2026-11-12T16:02:46 
+2026-11-12T16:02:46 #15 [api  5/10] RUN python -m pip install --no-cache-dir --upgrade pip==26.2.1 && pip install --no-cache-dir -r requirements.txt
+2026-11-12T16:02:46 #15 30.64 Collecting SQLAlchemy==2.0.38 (from -r requirements.txt (line 4))
+2026-11-12T16:02:46 #15 31.58   Downloading SQLAlchemy-2.0.38-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (9.6 kB)
+2026-11-12T16:02:46 #15 32.68 Collecting psycopg==3.2.5 (from psycopg[binary]==3.2.5->-r requirements.txt (line 5))
+2026-11-12T16:02:46 #15 32.94   Downloading psycopg-3.2.5-py3-none-any.whl.metadata (4.4 kB)
+2026-11-12T16:02:47 #15 33.31 Collecting pydantic-settings==2.7.1 (from -r requirements.txt (line 6))
+2026-11-12T16:02:47 #15 33.57   Downloading pydantic_settings-2.7.1-py3-none-any.whl.metadata (3.5 kB)
+2026-11-12T16:02:47 #15 33.87 Collecting python-multipart==0.0.32 (from -r requirements.txt (line 7))
+2026-11-12T16:02:48 #15 34.08   Downloading python_multipart-0.0.32-py3-none-any.whl.metadata (2.1 kB)
+2026-11-12T16:02:48 #15 34.44 Collecting PyJWT==2.13.0 (from -r requirements.txt (line 8))
+2026-11-12T16:02:48 #15 34.67   Downloading pyjwt-2.13.0-py3-none-any.whl.metadata (3.4 kB)
+2026-11-12T16:02:48 #15 34.91 Collecting pwdlib==0.2.1 (from pwdlib[argon2]==0.2.1->-r requirements.txt (line 9))
+2026-11-12T16:02:49 #15 35.11   Downloading pwdlib-0.2.1-py3-none-any.whl.metadata (4.3 kB)
+2026-11-12T16:02:49 #15 35.36 Collecting prometheus-client==0.21.1 (from -r requirements.txt (line 10))
+2026-11-12T16:02:49 #15 35.57   Downloading prometheus_client-0.21.1-py3-none-any.whl.metadata (1.8 kB)
+2026-11-12T16:02:50 #15 36.41 Collecting redis==5.2.1 (from -r requirements.txt (line 11))
+2026-11-12T16:02:51 #15 37.33   Downloading redis-5.2.1-py3-none-any.whl.metadata (9.1 kB)
+2026-11-12T16:02:52 #15 38.65 Collecting pandas==2.2.3 (from -r requirements.txt (line 12))
+2026-11-12T16:02:52 #15 38.99   Downloading pandas-2.2.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (89 kB)
+2026-11-12T16:02:55 #15 41.63 Collecting numpy==2.2.3 (from -r requirements.txt (line 13))
+2026-11-12T16:02:55 #15 41.90   Downloading numpy-2.2.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (62 kB)
+2026-11-12T16:02:56 #15 42.86 Collecting scikit-learn==1.6.1 (from -r requirements.txt (line 14))
+2026-11-12T16:02:57 #15 43.05   Downloading scikit_learn-1.6.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (18 kB)
+2026-11-12T16:02:57 #15 43.31 Collecting httpx==0.28.1 (from -r requirements.txt (line 15))
+2026-11-12T16:02:57 #15 43.55   Downloading httpx-0.28.1-py3-none-any.whl.metadata (7.1 kB)
+2026-11-12T16:02:57 #15 43.84 Collecting pytest==9.1.1 (from -r requirements.txt (line 16))
+2026-11-12T16:02:58 #15 44.05   Downloading pytest-9.1.1-py3-none-any.whl.metadata (7.6 kB)
+2026-11-12T16:02:58 #15 44.30 Collecting pytest-cov==6.0.0 (from -r requirements.txt (line 17))
+2026-11-12T16:02:58 #15 44.51   Downloading pytest_cov-6.0.0-py3-none-any.whl.metadata (27 kB)
+2026-11-12T16:02:59 #15 45.33 Collecting pydantic>=2.9.0 (from fastapi==0.141.1->-r requirements.txt (line 1))
+2026-11-12T16:02:59 #15 45.52   Downloading pydantic-2.14.3-py3-none-any.whl.metadata (141 kB)
+2026-11-12T16:02:59 #15 45.97 Collecting typing-extensions>=4.8.0 (from fastapi==0.141.1->-r requirements.txt (line 1))
+2026-11-12T16:03:00 #15 46.16   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+2026-11-12T16:03:00 #15 46.41 Collecting typing-inspection>=0.4.2 (from fastapi==0.141.1->-r requirements.txt (line 1))
+2026-11-12T16:03:00 #15 46.60   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+2026-11-12T16:03:00 #15 46.88 Collecting annotated-doc>=0.0.2 (from fastapi==0.141.1->-r requirements.txt (line 1))
+2026-11-12T16:03:01 #15 47.08   Downloading annotated_doc-0.0.6-py3-none-any.whl.metadata (6.5 kB)
+2026-11-12T16:03:01 #15 47.33 Collecting anyio<5,>=3.6.2 (from starlette==1.6.0->-r requirements.txt (line 2))
+2026-11-12T16:03:01 #15 47.53   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+2026-11-12T16:03:01 #15 47.79 Collecting click>=7.0 (from uvicorn==0.34.0->-r requirements.txt (line 3))
+2026-11-12T16:03:01 #15 48.02   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+2026-11-12T16:03:02 #15 48.25 Collecting h11>=0.8 (from uvicorn==0.34.0->-r requirements.txt (line 3))
+2026-11-12T16:03:02 #15 48.45   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+2026-11-12T16:03:03 #15 49.59 Collecting greenlet!=0.4.17 (from SQLAlchemy==2.0.38->-r requirements.txt (line 4))
+2026-11-12T16:03:03 #15 49.83   Downloading greenlet-3.5.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+2026-11-12T16:03:04 #15 50.07 Collecting python-dotenv>=0.21.0 (from pydantic-settings==2.7.1->-r requirements.txt (line 6))
+2026-11-12T16:03:04 #15 50.45   Downloading python_dotenv-1.2.4-py3-none-any.whl.metadata (29 kB)
+2026-11-12T16:03:04 #15 50.84 Collecting python-dateutil>=2.8.2 (from pandas==2.2.3->-r requirements.txt (line 12))
+2026-11-12T16:03:05 #15 51.04   Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+2026-11-12T16:03:05 #15 51.39 Collecting pytz>=2020.1 (from pandas==2.2.3->-r requirements.txt (line 12))
+2026-11-12T16:03:05 #15 51.60   Downloading pytz-2026.6-py2.py3-none-any.whl.metadata (22 kB)
+2026-11-12T16:03:05 #15 51.84 Collecting tzdata>=2022.7 (from pandas==2.2.3->-r requirements.txt (line 12))
+2026-11-12T16:03:06 #15 52.05   Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+2026-11-12T16:03:06 #15 52.86 Collecting scipy>=1.6.0 (from scikit-learn==1.6.1->-r requirements.txt (line 14))
+2026-11-12T16:03:07 #15 53.12   Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+2026-11-12T16:03:07 #15 53.41 Collecting joblib>=1.2.0 (from scikit-learn==1.6.1->-r requirements.txt (line 14))
+2026-11-12T16:03:07 #15 53.68   Downloading joblib-1.6.0-py3-none-any.whl.metadata (6.5 kB)
+2026-11-12T16:03:07 #15 53.91 Collecting threadpoolctl>=3.1.0 (from scikit-learn==1.6.1->-r requirements.txt (line 14))
+2026-11-12T16:03:08 #15 54.10   Downloading threadpoolctl-3.8.0-py3-none-any.whl.metadata (29 kB)
+2026-11-12T16:03:08 #15 54.38 Collecting certifi (from httpx==0.28.1->-r requirements.txt (line 15))
+2026-11-12T16:03:08 #15 54.59   Downloading certifi-2026.10.23-py3-none-any.whl.metadata (2.5 kB)
+2026-11-12T16:03:08 #15 54.86 Collecting httpcore==1.* (from httpx==0.28.1->-r requirements.txt (line 15))
+2026-11-12T16:03:09 #15 55.11   Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+2026-11-12T16:03:09 #15 55.37 Collecting idna (from httpx==0.28.1->-r requirements.txt (line 15))
+2026-11-12T16:03:09 #15 55.58   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+2026-11-12T16:03:09 #15 55.80 Collecting iniconfig>=1.0.1 (from pytest==9.1.1->-r requirements.txt (line 16))
+2026-11-12T16:03:09 #15 56.02   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+2026-11-12T16:03:10 #15 56.25 Collecting packaging>=22 (from pytest==9.1.1->-r requirements.txt (line 16))
+2026-11-12T16:03:10 #15 56.45   Downloading packaging-26.3-py3-none-any.whl.metadata (3.5 kB)
+2026-11-12T16:03:10 #15 56.66 Collecting pluggy<2,>=1.5 (from pytest==9.1.1->-r requirements.txt (line 16))
+2026-11-12T16:03:10 #15 56.87   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+2026-11-12T16:03:11 #15 57.12 Collecting pygments>=2.7.2 (from pytest==9.1.1->-r requirements.txt (line 16))
+2026-11-12T16:03:11 #15 57.33   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+2026-11-12T16:03:13 #15 59.97 Collecting coverage>=7.5 (from coverage[toml]>=7.5->pytest-cov==6.0.0->-r requirements.txt (line 17))
+2026-11-12T16:03:14 #15 60.17   Downloading coverage-7.17.2-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (8.1 kB)
+2026-11-12T16:03:14 #15 61.01 Collecting psycopg-binary==3.2.5 (from psycopg[binary]==3.2.5->-r requirements.txt (line 5))
+2026-11-12T16:03:15 #15 61.22   Downloading psycopg_binary-3.2.5-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (2.8 kB)
+2026-11-12T16:03:15 #15 61.48 Collecting argon2-cffi<24,>=23.1.0 (from pwdlib[argon2]==0.2.1->-r requirements.txt (line 9))
+2026-11-12T16:03:15 #15 61.68   Downloading argon2_cffi-23.1.0-py3-none-any.whl.metadata (5.2 kB)
+2026-11-12T16:03:15 #15 61.93 Collecting argon2-cffi-bindings (from argon2-cffi<24,>=23.1.0->pwdlib[argon2]==0.2.1->-r requirements.txt (line 9))
+2026-11-12T16:03:16 #15 62.16   Downloading argon2_cffi_bindings-26.1.0-cp310-abi3-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl.metadata (7.5 kB)
+2026-11-12T16:03:16 #15 62.43 Collecting cloudpickle>=3.0 (from joblib>=1.2.0->scikit-learn==1.6.1->-r requirements.txt (line 14))
+2026-11-12T16:03:16 #15 62.63   Downloading cloudpickle-3.1.2-py3-none-any.whl.metadata (7.1 kB)
+2026-11-12T16:03:16 #15 62.95 Collecting annotated-types>=0.6.0 (from pydantic>=2.9.0->fastapi==0.141.1->-r requirements.txt (line 1))
+2026-11-12T16:03:17 #15 63.13   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+2026-11-12T16:03:20 #15 67.02 Collecting pydantic-core==2.50.4 (from pydantic>=2.9.0->fastapi==0.141.1->-r requirements.txt (line 1))
+2026-11-12T16:03:21 #15 67.31   Downloading pydantic_core-2.50.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+2026-11-12T16:03:21 #15 68.05 Collecting cffi>=1.0.1 (from argon2-cffi-bindings->argon2-cffi<24,>=23.1.0->pwdlib[argon2]==0.2.1->-r requirements.txt (line 9))
+2026-11-12T16:03:22 #15 68.27   Downloading cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.5 kB)
+2026-11-12T16:03:22 #15 68.52 Collecting pycparser (from cffi>=1.0.1->argon2-cffi-bindings->argon2-cffi<24,>=23.1.0->pwdlib[argon2]==0.2.1->-r requirements.txt (line 9))
+2026-11-12T16:03:22 #15 68.74   Downloading pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+2026-11-12T16:03:23 #15 69.12 Downloading fastapi-0.141.1-py3-none-any.whl (131 kB)
+2026-11-12T16:03:23 #15 69.38 Downloading starlette-1.6.0-py3-none-any.whl (75 kB)
+2026-11-12T16:03:23 #15 69.76 Downloading uvicorn-0.34.0-py3-none-any.whl (62 kB)
+2026-11-12T16:03:23 #15 69.98 Downloading SQLAlchemy-2.0.38-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.3 MB)
+2026-11-12T16:03:26 #15 72.23    â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â” 3.3/3.3 MB 1.5 MB/s  0:00:02
+2026-11-12T16:03:26 #15 72.58 Downloading psycopg-3.2.5-py3-none-any.whl (198 kB)
+2026-11-12T16:03:26 #15 72.93 Downloading pydantic_settings-2.7.1-py3-none-any.whl (29 kB)
+2026-11-12T16:03:27 #15 73.23 Downloading python_multipart-0.0.32-py3-none-any.whl (30 kB)
+2026-11-12T16:03:27 #15 73.44 Downloading pyjwt-2.13.0-py3-none-any.whl (31 kB)
+2026-11-12T16:03:27 #15 73.70 Downloading pwdlib-0.2.1-py3-none-any.whl (8.1 kB)
+2026-11-12T16:03:27 #15 73.98 Downloading prometheus_client-0.21.1-py3-none-any.whl (54 kB)
+2026-11-12T16:03:28 #15 74.23 Downloading redis-5.2.1-py3-none-any.whl (261 kB)
+2026-11-12T16:03:28 #15 74.78 Downloading pandas-2.2.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (12.7 MB)
+2026-11-12T16:03:33 #15 78.95    â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â” 12.7/12.7 MB 3.0 MB/s  0:00:04
+2026-11-12T16:03:33 #15 79.16 Downloading numpy-2.2.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (16.1 MB)
+2026-11-12T16:03:36 #15 82.54    â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â” 16.1/16.1 MB 4.8 MB/s  0:00:03
+2026-11-12T16:03:37 #15 83.14 Downloading scikit_learn-1.6.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (13.1 MB)
+2026-11-12T16:03:40 #15 86.30    â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â” 13.1/13.1 MB 4.2 MB/s  0:00:03
+2026-11-12T16:03:40 #15 86.60 Downloading httpx-0.28.1-py3-none-any.whl (73 kB)
+2026-11-12T16:03:40 #15 86.83 Downloading pytest-9.1.1-py3-none-any.whl (386 kB)
+2026-11-12T16:03:41 #15 87.25 Downloading pytest_cov-6.0.0-py3-none-any.whl (22 kB)
+2026-11-12T16:03:41 #15 87.50 Downloading psycopg_binary-3.2.5-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (4.3 MB)
+2026-11-12T16:03:43 #15 89.21    â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â” 4.3/4.3 MB 2.6 MB/s  0:00:01
+2026-11-12T16:03:43 #15 89.42 Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+2026-11-12T16:03:43 #15 89.75 Downloading argon2_cffi-23.1.0-py3-none-any.whl (15 kB)
+2026-11-12T16:03:43 #15 90.03 Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+2026-11-12T16:03:44 #15 90.31 Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+2026-11-12T16:03:44 #15 90.52 Downloading annotated_doc-0.0.6-py3-none-any.whl (5.3 kB)
+2026-11-12T16:03:44 #15 90.72 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+2026-11-12T16:03:44 #15 90.97 Downloading coverage-7.17.2-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (263 kB)
+2026-11-12T16:03:45 #15 91.40 Downloading greenlet-3.5.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (621 kB)
+2026-11-12T16:03:45 #15 91.60    â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â” 621.4/621.4 kB 5.2 MB/s  0:00:00
+2026-11-12T16:03:45 #15 91.83 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+2026-11-12T16:03:46 #15 92.11 Downloading idna-3.20-py3-none-any.whl (69 kB)
+2026-11-12T16:03:46 #15 92.39 Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+2026-11-12T16:03:46 #15 92.62 Downloading joblib-1.6.0-py3-none-any.whl (306 kB)
+2026-11-12T16:03:46 #15 92.92 Downloading cloudpickle-3.1.2-py3-none-any.whl (22 kB)
+2026-11-12T16:03:47 #15 93.12 Downloading packaging-26.3-py3-none-any.whl (129 kB)
+2026-11-12T16:03:47 #15 93.34 Downloading pydantic-2.14.3-py3-none-any.whl (494 kB)
+2026-11-12T16:03:47 #15 93.83 Downloading pydantic_core-2.50.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+2026-11-12T16:03:48 #15 94.89    â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â” 2.3/2.3 MB 6.0 MB/s  0:00:01
+2026-11-12T16:03:49 #15 95.10 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+2026-11-12T16:03:49 #15 95.31 Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+2026-11-12T16:03:49 #15 95.74    â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â” 1.3/1.3 MB 3.0 MB/s  0:00:00
+2026-11-12T16:03:49 #15 95.96 Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+2026-11-12T16:03:50 #15 96.25 Downloading python_dotenv-1.2.4-py3-none-any.whl (23 kB)
+2026-11-12T16:03:50 #15 96.47 Downloading pytz-2026.6-py2.py3-none-any.whl (506 kB)
+2026-11-12T16:03:50 #15 96.81 Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+2026-11-12T16:04:01 #15 107.5    â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â”â” 35.3/35.3 MB 3.3 MB/s  0:00:10
+2026-11-12T16:04:01 #15 107.8 Downloading threadpoolctl-3.8.0-py3-none-any.whl (32 kB)
+2026-11-12T16:04:01 #15 108.0 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+2026-11-12T16:04:02 #15 108.2 Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+2026-11-12T16:04:02 #15 108.9 Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+2026-11-12T16:04:03 #15 109.8 Downloading argon2_cffi_bindings-26.1.0-cp310-abi3-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (26 kB)
+2026-11-12T16:04:03 #15 110.0 Downloading cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (221 kB)
+2026-11-12T16:04:04 #15 110.4 Downloading certifi-2026.10.23-py3-none-any.whl (135 kB)
+2026-11-12T16:04:04 #15 110.7 Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+2026-11-12T16:04:05 #15 112.0 Installing collected packages: pytz, tzdata, typing-extensions, threadpoolctl, redis, python-multipart, python-dotenv, PyJWT, pygments, pycparser, pwdlib, psycopg-binary, prometheus-client, pluggy, packaging, numpy, iniconfig, idna, h11, greenlet, coverage, cloudpickle, click, certifi, annotated-types, annotated-doc, uvicorn, typing-inspection, SQLAlchemy, scipy, python-dateutil, pytest, pydantic-core, psycopg, joblib, httpcore, cffi, anyio, starlette, scikit-learn, pytest-cov, pydantic, pandas, httpx, argon2-cffi-bindings, pydantic-settings, fastapi, argon2-cffi
+2026-11-12T16:04:11 Before exam day: click Prepare / rebuild once and rehearse.
+On exam day: click Start project. No commands needed.
+Docker Desktop must be installed. Keep the original project folder in place.
+Login: admin@globalcommerce.local / Admin123!
+Nothing is uploaded. Closing this window does not stop the project.
+2026-11-12T16:04:16 Starting services...
+2026-11-12T16:04:17  Container globalcommerce-postgres-1 Running 
+2026-11-12T16:04:17  Container globalcommerce-redis-1 Running 
+2026-11-12T16:04:17  Container globalcommerce-api-1 Running 
+2026-11-12T16:04:17  Container globalcommerce-frontend-1 Running 
+2026-11-12T16:04:17  Container globalcommerce-grafana-1 Running 
+2026-11-12T16:04:17  Container globalcommerce-redis-1 Waiting 
+2026-11-12T16:04:17  Container globalcommerce-postgres-1 Waiting 
+2026-11-12T16:04:18  Container globalcommerce-redis-1 Healthy 
+2026-11-12T16:04:18  Container globalcommerce-postgres-1 Healthy 
+2026-11-12T16:04:18  Container globalcommerce-api-1 Waiting 
+2026-11-12T16:04:18  Container globalcommerce-api-1 Waiting 
+2026-11-12T16:04:18  Container globalcommerce-api-1 Healthy 
+2026-11-12T16:04:18  Container globalcommerce-api-1 Healthy 
+2026-11-12T16:04:18  Container globalcommerce-prometheus-1 Starting 
+2026-11-12T16:04:18 Error response from daemon: ports are not available: exposing port TCP 127.0.0.1:9090 -> 127.0.0.1:0: listen tcp4 127.0.0.1:9090: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+2026-11-12T16:04:18 ERROR: Startup failed. Check Docker Desktop and the messages above.
+2026-11-12T16:10:37  Container globalcommerce-frontend-1 Stopping 
+2026-11-12T16:10:37  Container globalcommerce-grafana-1 Stopping 
+2026-11-12T16:10:41  Container globalcommerce-grafana-1 Stopped 
+2026-11-12T16:10:41  Container globalcommerce-prometheus-1 Stopping 
+2026-11-12T16:10:41  Container globalcommerce-prometheus-1 Stopped 
+2026-11-12T16:10:41  Container globalcommerce-frontend-1 Stopped 
+2026-11-12T16:10:41  Container globalcommerce-api-1 Stopping 
+2026-11-12T16:10:45  Container globalcommerce-api-1 Stopped 
+2026-11-12T16:10:45  Container globalcommerce-postgres-1 Stopping 
+2026-11-12T16:10:45  Container globalcommerce-redis-1 Stopping 
+2026-11-12T16:10:45  Container globalcommerce-redis-1 Stopped 
+2026-11-12T16:10:45  Container globalcommerce-postgres-1 Stopped 
+2026-11-12T16:10:45 Project stopped. Database preserved.
+2026-11-12T16:11:11 Starting services...
+2026-11-12T16:11:12  Container globalcommerce-api-1 Recreate 
+2026-11-12T16:11:14  Container globalcommerce-api-1 Recreated 
+2026-11-12T16:11:14  Container globalcommerce-prometheus-1 Creating 
+2026-11-12T16:11:14  Container globalcommerce-frontend-1 Recreate 
+2026-11-12T16:11:14  Container globalcommerce-prometheus-1 Created 
+2026-11-12T16:11:14  Container globalcommerce-frontend-1 Recreated 
+2026-11-12T16:11:14  Container globalcommerce-redis-1 Starting 
+2026-11-12T16:11:14  Container globalcommerce-postgres-1 Starting 
+2026-11-12T16:11:15  Container globalcommerce-redis-1 Started 
+2026-11-12T16:11:16  Container globalcommerce-postgres-1 Started 
+2026-11-12T16:11:16  Container globalcommerce-postgres-1 Waiting 
+2026-11-12T16:11:16  Container globalcommerce-redis-1 Waiting 
+2026-11-12T16:11:21  Container globalcommerce-redis-1 Healthy 
+2026-11-12T16:11:21  Container globalcommerce-postgres-1 Healthy 
+2026-11-12T16:11:21  Container globalcommerce-api-1 Starting 
+2026-11-12T16:11:22  Container globalcommerce-api-1 Started 
+2026-11-12T16:11:22  Container globalcommerce-api-1 Waiting 
+2026-11-12T16:11:22  Container globalcommerce-api-1 Waiting 
+2026-11-12T16:11:34  Container globalcommerce-api-1 Healthy 
+2026-11-12T16:11:34  Container globalcommerce-prometheus-1 Starting 
+2026-11-12T16:11:34  Container globalcommerce-api-1 Healthy 
+2026-11-12T16:11:34  Container globalcommerce-frontend-1 Starting 
+2026-11-12T16:11:34  Container globalcommerce-frontend-1 Started 
+2026-11-12T16:11:34 Error response from daemon: ports are not available: exposing port TCP 127.0.0.1:9090 -> 127.0.0.1:0: listen tcp4 127.0.0.1:9090: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+2026-11-12T16:11:34 ERROR: Startup failed. Check Docker Desktop and the messages above.
+2026-11-12T16:19:55 Before exam day: click Prepare / rebuild once and rehearse.
+On exam day: click Start project. No commands needed.
+Docker Desktop must be installed. Keep the original project folder in place.
+Login: admin@globalcommerce.local / Admin123!
+Nothing is uploaded. Closing this window does not stop the project.
+2026-11-12T16:19:57 Starting services...
+2026-11-12T16:19:58  Container globalcommerce-frontend-1 Running 
+2026-11-12T16:19:58  Container globalcommerce-postgres-1 Running 
+2026-11-12T16:19:58  Container globalcommerce-redis-1 Running 
+2026-11-12T16:19:58  Container globalcommerce-api-1 Running 
+2026-11-12T16:19:58  Container globalcommerce-prometheus-1 Recreate 
+2026-11-12T16:19:59  Container globalcommerce-prometheus-1 Recreated 
+2026-11-12T16:19:59  Container globalcommerce-redis-1 Waiting 
+2026-11-12T16:19:59  Container globalcommerce-postgres-1 Waiting 
+2026-11-12T16:19:59  Container globalcommerce-redis-1 Healthy 
+2026-11-12T16:19:59  Container globalcommerce-postgres-1 Healthy 
+2026-11-12T16:19:59  Container globalcommerce-api-1 Waiting 
+2026-11-12T16:19:59  Container globalcommerce-api-1 Waiting 
+2026-11-12T16:20:00  Container globalcommerce-api-1 Healthy 
+2026-11-12T16:20:00  Container globalcommerce-api-1 Healthy 
+2026-11-12T16:20:00  Container globalcommerce-prometheus-1 Starting 
+2026-11-12T16:20:01  Container globalcommerce-prometheus-1 Started 
+2026-11-12T16:20:01  Container globalcommerce-grafana-1 Starting 
+2026-11-12T16:20:01  Container globalcommerce-grafana-1 Started 
+2026-11-12T16:20:01  Container globalcommerce-api-1 Waiting 
+2026-11-12T16:20:01  Container globalcommerce-frontend-1 Waiting 
+2026-11-12T16:20:02  Container globalcommerce-prometheus-1 Waiting 
+2026-11-12T16:20:02  Container globalcommerce-grafana-1 Waiting 
+2026-11-12T16:20:02  Container globalcommerce-postgres-1 Waiting 
+2026-11-12T16:20:02  Container globalcommerce-redis-1 Waiting 
+2026-11-12T16:20:02  Container globalcommerce-frontend-1 Healthy 
+2026-11-12T16:20:02  Container globalcommerce-grafana-1 Healthy 
+2026-11-12T16:20:02  Container globalcommerce-postgres-1 Healthy 
+2026-11-12T16:20:02  Container globalcommerce-redis-1 Healthy 
+2026-11-12T16:20:02  Container globalcommerce-prometheus-1 Healthy 
+2026-11-12T16:20:02  Container globalcommerce-api-1 Healthy 
+2026-11-12T16:20:06 Website ready. Opening your browser.
+2026-11-14T23:39:11 Before exam day: click Prepare / rebuild once and rehearse.
+On exam day: click Start project. No commands needed.
+Docker Desktop must be installed. Keep the original project folder in place.
+Login: admin@globalcommerce.local / Admin123!
+Nothing is uploaded. Closing this window does not stop the project.
+2026-11-14T23:39:14 Starting Docker Desktop. Waiting for its Linux engine...
+2026-11-14T23:40:00 Starting services...
+2026-11-14T23:40:02  Container globalcommerce-postgres-1 Running 
+2026-11-14T23:40:02  Container globalcommerce-redis-1 Running 
+2026-11-14T23:40:02  Container globalcommerce-api-1 Running 
+2026-11-14T23:40:02  Container globalcommerce-frontend-1 Running 
+2026-11-14T23:40:02  Container globalcommerce-prometheus-1 Running 
+2026-11-14T23:40:02  Container globalcommerce-grafana-1 Running 
+2026-11-14T23:40:02  Container globalcommerce-postgres-1 Waiting 
+2026-11-14T23:40:02  Container globalcommerce-redis-1 Waiting 
+2026-11-14T23:40:02  Container globalcommerce-postgres-1 Healthy 
+2026-11-14T23:40:02  Container globalcommerce-redis-1 Healthy 
+2026-11-14T23:40:02  Container globalcommerce-api-1 Waiting 
+2026-11-14T23:40:02  Container globalcommerce-api-1 Waiting 
+2026-11-14T23:40:14  Container globalcommerce-api-1 Healthy 
+2026-11-14T23:40:15  Container globalcommerce-api-1 Healthy 
+2026-11-14T23:40:15  Container globalcommerce-redis-1 Waiting 
+2026-11-14T23:40:15  Container globalcommerce-api-1 Waiting 
+2026-11-14T23:40:15  Container globalcommerce-frontend-1 Waiting 
+2026-11-14T23:40:15  Container globalcommerce-prometheus-1 Waiting 
+2026-11-14T23:40:15  Container globalcommerce-grafana-1 Waiting 
+2026-11-14T23:40:15  Container globalcommerce-postgres-1 Waiting 
+2026-11-14T23:40:15  Container globalcommerce-postgres-1 Healthy 
+2026-11-14T23:40:15  Container globalcommerce-redis-1 Healthy 
+2026-11-14T23:40:15  Container globalcommerce-api-1 Healthy 
+2026-11-14T23:40:15  Container globalcommerce-grafana-1 Healthy 
+2026-11-14T23:40:15  Container globalcommerce-frontend-1 Healthy 
+2026-11-14T23:40:15  Container globalcommerce-prometheus-1 Healthy 
+2026-11-14T23:40:18 Website ready. Opening your browser.
+2026-11-20T23:12:46 Before exam day: click Prepare / rebuild once and rehearse.
+On exam day: click Start project. No commands needed.
+Docker Desktop must be installed. Keep the original project folder in place.
+Login: admin@globalcommerce.local / Admin123!
+Nothing is uploaded. Closing this window does not stop the project.
+2026-11-20T23:12:49 Starting Docker Desktop. Waiting for its Linux engine...
+2026-11-20T23:13:49 Starting services...
+2026-11-20T23:13:51  Container globalcommerce-frontend-1 Running 
+2026-11-20T23:13:51  Container globalcommerce-prometheus-1 Running 
+2026-11-20T23:13:51  Container globalcommerce-grafana-1 Running 
+2026-11-20T23:13:51  Container globalcommerce-postgres-1 Running 
+2026-11-20T23:13:51  Container globalcommerce-redis-1 Running 
+2026-11-20T23:13:51  Container globalcommerce-api-1 Running 
+2026-11-20T23:13:52  Container globalcommerce-postgres-1 Waiting 
+2026-11-20T23:13:52  Container globalcommerce-redis-1 Waiting 
+2026-11-20T23:13:53  Container globalcommerce-redis-1 Healthy 
+2026-11-20T23:13:53  Container globalcommerce-postgres-1 Healthy 
+2026-11-20T23:13:53  Container globalcommerce-api-1 Waiting 
+2026-11-20T23:13:53  Container globalcommerce-api-1 Waiting 
+2026-11-20T23:14:24  Container globalcommerce-api-1 Healthy 
+2026-11-20T23:14:24  Container globalcommerce-api-1 Healthy 
+2026-11-20T23:14:24  Container globalcommerce-grafana-1 Waiting 
+2026-11-20T23:14:24  Container globalcommerce-postgres-1 Waiting 
+2026-11-20T23:14:24  Container globalcommerce-redis-1 Waiting 
+2026-11-20T23:14:24  Container globalcommerce-api-1 Waiting 
+2026-11-20T23:14:24  Container globalcommerce-frontend-1 Waiting 
+2026-11-20T23:14:24  Container globalcommerce-prometheus-1 Waiting 
+2026-11-20T23:14:25  Container globalcommerce-postgres-1 Healthy 
+2026-11-20T23:14:25  Container globalcommerce-frontend-1 Healthy 
+2026-11-20T23:14:25  Container globalcommerce-redis-1 Healthy 
+2026-11-20T23:14:25  Container globalcommerce-grafana-1 Healthy 
+2026-11-20T23:14:25  Container globalcommerce-prometheus-1 Healthy 
+2026-11-20T23:14:25  Container globalcommerce-api-1 Healthy 
+2026-11-20T23:14:29 Website ready. Opening your browser.
+2026-11-23T14:56:52 Before exam day: click Prepare / rebuild once and rehearse.
+On exam day: click Start project. No commands needed.
+Docker Desktop must be installed. Keep the original project folder in place.
+Login: admin@globalcommerce.local / Admin123!
+Nothing is uploaded. Closing this window does not stop the project.
+2026-11-23T14:56:56 Starting Docker Desktop. Waiting for its Linux engine...
+2026-11-23T14:57:35 Starting services...
+2026-11-23T14:57:38  Container globalcommerce-prometheus-1 Running 
+2026-11-23T14:57:38  Container globalcommerce-grafana-1 Running 
+2026-11-23T14:57:38  Container globalcommerce-postgres-1 Running 
+2026-11-23T14:57:38  Container globalcommerce-redis-1 Running 
+2026-11-23T14:57:38  Container globalcommerce-api-1 Running 
+2026-11-23T14:57:38  Container globalcommerce-frontend-1 Running 
+2026-11-23T14:57:38  Container globalcommerce-redis-1 Waiting 
+2026-11-23T14:57:38  Container globalcommerce-postgres-1 Waiting 
+2026-11-23T14:57:39  Container globalcommerce-redis-1 Healthy 
+2026-11-23T14:57:43  Container globalcommerce-postgres-1 Healthy 
+2026-11-23T14:57:43  Container globalcommerce-api-1 Waiting 
+2026-11-23T14:57:43  Container globalcommerce-api-1 Waiting 
+2026-11-23T14:58:02  Container globalcommerce-api-1 Healthy 
+2026-11-23T14:58:02  Container globalcommerce-api-1 Healthy 
+2026-11-23T14:58:02  Container globalcommerce-grafana-1 Waiting 
+2026-11-23T14:58:02  Container globalcommerce-postgres-1 Waiting 
+2026-11-23T14:58:02  Container globalcommerce-redis-1 Waiting 
+2026-11-23T14:58:02  Container globalcommerce-api-1 Waiting 
+2026-11-23T14:58:02  Container globalcommerce-frontend-1 Waiting 
+2026-11-23T14:58:02  Container globalcommerce-prometheus-1 Waiting 
+2026-11-23T14:58:02  Container globalcommerce-frontend-1 Healthy 
+2026-11-23T14:58:02  Container globalcommerce-prometheus-1 Healthy 
+2026-11-23T14:58:02  Container globalcommerce-api-1 Healthy 
+2026-11-23T14:58:03  Container globalcommerce-redis-1 Healthy 
+2026-11-23T14:58:03  Container globalcommerce-grafana-1 Healthy 
+2026-11-23T14:58:03  Container globalcommerce-postgres-1 Healthy 
+2026-11-23T14:58:05 Website ready. Opening your browser.
+2026-11-25T18:57:04 Before exam day: click Prepare / rebuild once and rehearse.
+On exam day: click Start project. No commands needed.
+Docker Desktop must be installed. Keep the original project folder in place.
+Login: admin@globalcommerce.local / Admin123!
+Nothing is uploaded. Closing this window does not stop the project.
+2026-11-25T18:57:08 Starting Docker Desktop. Waiting for its Linux engine...
+2026-11-25T18:57:57 Starting services...
+2026-11-25T18:58:04  Container globalcommerce-postgres-1 Running 
+2026-11-25T18:58:04  Container globalcommerce-redis-1 Running 
+2026-11-25T18:58:04  Container globalcommerce-api-1 Running 
+2026-11-25T18:58:04  Container globalcommerce-frontend-1 Running 
+2026-11-25T18:58:04  Container globalcommerce-prometheus-1 Running 
+2026-11-25T18:58:04  Container globalcommerce-grafana-1 Running 
+2026-11-25T18:58:04  Container globalcommerce-postgres-1 Waiting 
+2026-11-25T18:58:04  Container globalcommerce-redis-1 Waiting 
+2026-11-25T18:58:05  Container globalcommerce-redis-1 Healthy 
+2026-11-25T18:58:06  Container globalcommerce-postgres-1 Healthy 
+2026-11-25T18:58:06  Container globalcommerce-api-1 Waiting 
+2026-11-25T18:58:06  Container globalcommerce-api-1 Waiting 
+2026-11-25T18:58:23  Container globalcommerce-api-1 Healthy 
+2026-11-25T18:58:23  Container globalcommerce-api-1 Healthy 
+2026-11-25T18:58:23  Container globalcommerce-redis-1 Waiting 
+2026-11-25T18:58:23  Container globalcommerce-api-1 Waiting 
+2026-11-25T18:58:23  Container globalcommerce-frontend-1 Waiting 
+2026-11-25T18:58:23  Container globalcommerce-prometheus-1 Waiting 
+2026-11-25T18:58:23  Container globalcommerce-grafana-1 Waiting 
+2026-11-25T18:58:23  Container globalcommerce-postgres-1 Waiting 
+2026-11-25T18:58:23  Container globalcommerce-redis-1 Healthy 
+2026-11-25T18:58:23  Container globalcommerce-postgres-1 Healthy 
+2026-11-25T18:58:23  Container globalcommerce-api-1 Healthy 
+2026-11-25T18:58:23  Container globalcommerce-prometheus-1 Healthy 
+2026-11-25T18:58:23  Container globalcommerce-grafana-1 Healthy 
+2026-11-25T18:58:23  Container globalcommerce-frontend-1 Healthy 
+2026-11-25T18:58:26 Website ready. Opening your browser.

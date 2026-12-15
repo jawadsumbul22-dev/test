@@ -1,0 +1,544 @@
+SLIDE 1: GlobalCommerce
+TIME: 25 seconds
+
+ENGLISH TALK TRACK
+Assalamualaikum. I am Jawad Ahmad. I will explain the business problem, show the complete architecture and follow an order through the system. I will then demonstrate the local prototype and discuss its limitations.
+
+ROMAN URDU PRACTICE
+Pehle masla, phir poora system, phir aik order ka safar samjhaun ga. Aakhir mein live demo hoga.
+
+VIVA QUESTION
+What does this project actually solve?
+
+SOURCE
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/docs/project-report.md
+
+=================================================================
+
+SLIDE 2: The business problem
+TIME: 40 seconds
+
+ENGLISH TALK TRACK
+The client scenario describes disconnected business systems. My proof of concept links records so staff can explain stock, order status and forecasts. The scenario mentions five million daily transactions, but that is a fictional business requirement, not a tested capacity of this laptop.
+
+ROMAN URDU PRACTICE
+Mukhtalif systems ki wajah se stock aur orders ke numbers mukhtalif ho sakte hain. Yeh prototype un ko jorta hai.
+
+VIVA QUESTION
+How would you prove a business benefit?
+
+SOURCE
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/docs/project-report.md
+
+=================================================================
+
+SLIDE 3: Complete enterprise architecture
+TIME: 65 seconds
+
+ENGLISH TALK TRACK
+This is the complete implemented architecture. Read top to bottom: people use React, requests reach FastAPI security checks, then one of five business modules. All modules share PostgreSQL. Redis supports rate limiting. Prometheus collects API metrics and Grafana queries them. These are six Docker services, not five independently deployed business services. Payments and carrier activity are local simulations.
+
+ROMAN URDU PRACTICE
+Is diagram ko upar se neeche parhein: user, website, security checks, business modules aur database. Right side par monitoring hai.
+
+VIVA QUESTION
+Why use a modular monolith instead of microservices?
+
+SOURCE
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/docker-compose.yml
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/backend/app/main.py
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/docs/architecture.md
+
+=================================================================
+
+SLIDE 4: High-level solution architecture
+TIME: 30 seconds
+
+ENGLISH TALK TRACK
+The browser presents the interface. FastAPI validates actions and applies business rules. PostgreSQL stores the durable records. Responses return to the browser. Shared transactions are a reason for using one backend for this prototype.
+
+ROMAN URDU PRACTICE
+React screen dikhata hai, FastAPI faisla karta hai aur PostgreSQL record rakhta hai.
+
+VIVA QUESTION
+What happens if the browser closes after an order commits?
+
+SOURCE
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/docs/architecture.md
+
+=================================================================
+
+SLIDE 5: Detailed system architecture
+TIME: 35 seconds
+
+ENGLISH TALK TRACK
+Middleware adds technical controls. Protected routes identify the user and check permission and record ownership. The route dispatches to catalogue, order, planning or reporting logic. They share a database but have separate responsibilities in the code.
+
+ROMAN URDU PRACTICE
+Sirf button chhupana security nahin. Backend bhi har protected action ki ijazat check karta hai.
+
+VIVA QUESTION
+Where would you add a separate forecasting worker?
+
+SOURCE
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/backend/app/main.py
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/backend/app/security.py
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/backend/app/access.py
+
+=================================================================
+
+SLIDE 6: Marketplace management architecture
+TIME: 30 seconds
+
+ENGLISH TALK TRACK
+Administrators manage registration and seller status. Merchants have ownership restrictions on products and reports. Customers access their own profile and order records. The marketplace is the management layer connecting these actors.
+
+ROMAN URDU PRACTICE
+Marketplace seller aur customer ke accounts ko manage karta hai. Har role ka apna access hai.
+
+VIVA QUESTION
+Can a merchant read another merchant's orders?
+
+SOURCE
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/backend/app/access.py
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/backend/app/administration.py
+
+=================================================================
+
+SLIDE 7: Marketplace onboarding workflow
+TIME: 30 seconds
+
+ENGLISH TALK TRACK
+A new merchant begins pending. The administrator reviews and verifies the merchant or suspends the account. Verification is a business control and does not prove a real identity-checking integration. Customer registration creates a linked user account.
+
+ROMAN URDU PRACTICE
+Seller pehle pending hota hai. Admin review ke baad verified ya suspended karta hai.
+
+VIVA QUESTION
+How does verification support trust?
+
+SOURCE
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/backend/app/administration.py
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/backend/app/services/commerce.py
+
+=================================================================
+
+SLIDE 8: Inventory management architecture
+TIME: 35 seconds
+
+ENGLISH TALK TRACK
+Receipts, reservations, cancellations, deliveries and stock counts update a product-warehouse balance through transactions. The movement ledger explains why a quantity changed. Inventory availability is derived, not independently guessed by each dashboard.
+
+ROMAN URDU PRACTICE
+Har stock change ka reason aur history hoti hai. Available stock on-hand mein se reserved minus karke nikalta hai.
+
+VIVA QUESTION
+Why store stock movements as well as a balance?
+
+SOURCE
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/backend/app/models.py
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/backend/app/services/commerce.py
+
+=================================================================
+
+SLIDE 9: Warehouse management architecture
+TIME: 35 seconds
+
+ENGLISH TALK TRACK
+Receiving stock checks capacity while holding the relevant locks. Order allocation requires one warehouse with sufficient units of every requested item. Eligible balances are locked in a stable order. This simplifies consistency but prevents split shipments.
+
+ROMAN URDU PRACTICE
+Receipt par capacity check hoti hai. Order ke tamam items aik warehouse mein available honay chahiye.
+
+VIVA QUESTION
+What if no single warehouse can supply every item?
+
+SOURCE
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/backend/app/services/commerce.py
+
+=================================================================
+
+SLIDE 10: Inventory: one order, two units
+TIME: 40 seconds
+
+ENGLISH TALK TRACK
+Use these illustrative numbers to understand the rule, then record the actual balances during the demo. An order reserves two units. Delivery decreases both on hand and reserved. A separate pre-dispatch cancellation releases reserved stock.
+
+ROMAN URDU PRACTICE
+Order par available kam hota hai. Delivery par on-hand aur reserved dono kam hotay hain.
+
+VIVA QUESTION
+Why does available not decrease again on delivery?
+
+SOURCE
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/docs/demo-script.md
+
+=================================================================
+
+SLIDE 11: Order fulfilment workflow
+TIME: 40 seconds
+
+ENGLISH TALK TRACK
+Validate ownership and the idempotency key before allocating stock. Lock balances so concurrent requests cannot reserve the same units. Calculate simulated charges and save linked records together. A retry with the same payload returns the same order. Read the bottom stage as saved records and response; the commit precedes returning an order ID.
+
+ROMAN URDU PRACTICE
+Duplicate click se do orders nahin banne chahiye. Key aur database locks is risk ko control kartay hain.
+
+VIVA QUESTION
+How do you handle two customers buying the last unit?
+
+SOURCE
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/backend/app/services/commerce.py
+
+=================================================================
+
+SLIDE 12: Logistics management architecture
+TIME: 30 seconds
+
+ENGLISH TALK TRACK
+The shipment has a tracking number and event history. Staff request an allowed transition. The backend checks the state and records the event. Delivery triggers the simulated capture and inventory deduction once.
+
+ROMAN URDU PRACTICE
+Tracking number ke saath status, location aur time ki history store hoti hai.
+
+VIVA QUESTION
+What happens if delivered is submitted twice?
+
+SOURCE
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/backend/app/services/commerce.py
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/backend/app/models.py
+
+=================================================================
+
+SLIDE 13: Logistics workflow
+TIME: 35 seconds
+
+ENGLISH TALK TRACK
+Read the normal route across the top then back to delivered. Cancellation is limited to before dispatch. Transit, customs and out-for-delivery can move into delayed and recover to permitted stages. The diagram groups these exception transitions to keep the normal route readable.
+
+ROMAN URDU PRACTICE
+Har status se har status par jump nahin hota. System valid next stage check karta hai.
+
+VIVA QUESTION
+Can you cancel after dispatch?
+
+SOURCE
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/backend/app/services/commerce.py
+
+=================================================================
+
+SLIDE 14: AI demand forecasting architecture
+TIME: 40 seconds
+
+ENGLISH TALK TRACK
+Forecasting uses daily sales history, not a language model. It runs inside the backend on this laptop. The model predicts demand, records evaluation evidence and uses available stock to suggest replenishment. Error ranges are illustrative and are not calibrated probabilities.
+
+ROMAN URDU PRACTICE
+Yeh sales history se future demand ka andaza lagata hai. Suggestion ko insan review karta hai.
+
+VIVA QUESTION
+Where does the training data come from?
+
+SOURCE
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/backend/app/services/forecasting.py
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/docs/model-evaluation.md
+
+=================================================================
+
+SLIDE 15: Demand forecasting workflow
+TIME: 40 seconds
+
+ENGLISH TALK TRACK
+The model uses lag and rolling features based only on past observations. It evaluates recursive predictions on a later holdout and compares with a simple weekly baseline. It selects by MAE and refits before future predictions. The holdout is also used for selection, so a separate test set would give stronger independent evidence.
+
+ROMAN URDU PRACTICE
+Future ka data training mein nahin dena. Pehle dates par training aur baad wali dates par checking hoti hai.
+
+VIVA QUESTION
+Why is a simple baseline necessary?
+
+SOURCE
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/backend/app/services/forecasting.py
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/docs/model-evaluation.md
+
+=================================================================
+
+SLIDE 16: Forecast evidence
+TIME: 35 seconds
+
+ENGLISH TALK TRACK
+For this synthetic series the Random Forest MAE was 1.287 units per day against a baseline of 1.5. MAE is average absolute forecast error, not accuracy percentage. The saved evaluation uses 96 training days and 24 holdout days. Results for other series can differ.
+
+ROMAN URDU PRACTICE
+MAE 1.287 ka matlab average error taqreeban 1.287 units hai. Isay 98 percent accuracy nahin kehna.
+
+VIVA QUESTION
+Does the model beat the baseline on every series?
+
+SOURCE
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/reports/verification/forecast-evaluation.json
+
+=================================================================
+
+SLIDE 17: Enterprise network architecture
+TIME: 35 seconds
+
+ENGLISH TALK TRACK
+Docker Compose provides one local network with service-name discovery. Host ports are bound to loopback. Grafana is host port 3001 but container port 3000. PostgreSQL and Redis also have loopback-published ports in this demo. Loopback binding reduces remote exposure but does not replace production network controls.
+
+ROMAN URDU PRACTICE
+Laptop ke andar Docker network hai. Localhost ka matlab isi computer se access.
+
+VIVA QUESTION
+Why does Grafana use 3001 outside but 3000 inside?
+
+SOURCE
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/docker-compose.yml
+
+=================================================================
+
+SLIDE 18: Network flow diagram
+TIME: 30 seconds
+
+ENGLISH TALK TRACK
+The API checks the Redis counter and performs the database action. The browser receives JSON. Prometheus separately scrapes metrics and Grafana queries them. The arrows distinguish operational data from telemetry.
+
+ROMAN URDU PRACTICE
+Order data database mein jata hai. Prometheus sirf API measurements collect karta hai.
+
+VIVA QUESTION
+Does Grafana process customer orders?
+
+SOURCE
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/backend/app/main.py
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/infrastructure/prometheus/prometheus.yml
+
+=================================================================
+
+SLIDE 19: Data flow diagram: Level 0
+TIME: 40 seconds
+
+ENGLISH TALK TRACK
+This context diagram names the external actors and the data they exchange with the platform. Customers submit requests and receive their order details. Merchants work on owned product records. Staff maintain accounts and operational events. Analysts submit sales history and request forecasts and reports.
+
+ROMAN URDU PRACTICE
+Yahan poora system aik process hai. Sirf yeh dikhaya hai ke kaun data deta aur kaun result leta hai.
+
+VIVA QUESTION
+Why are database tables not shown at Level 0?
+
+SOURCE
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/diagrams/11-data-flow-level-0.mmd
+
+=================================================================
+
+SLIDE 20: Data flow diagram: Level 1
+TIME: 40 seconds
+
+ENGLISH TALK TRACK
+Level 1 decomposes the context process. Marketplace processing maintains accounts and products. Order processing uses products and stock and writes linked order, payment and shipment records. Forecasting reads daily sales history and available stock and writes forecasts and evaluation. Reporting aggregates the shared records. Arrows show dominant write paths; these processes also read their stores.
+
+ROMAN URDU PRACTICE
+Level 1 mein system ke andar ke processes aur un ke data stores dikhte hain.
+
+VIVA QUESTION
+What data must be consistent when creating an order?
+
+SOURCE
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/diagrams/12-data-flow-level-1.mmd
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/backend/app/models.py
+
+=================================================================
+
+SLIDE 21: Database ERD: commerce records
+TIME: 35 seconds
+
+ENGLISH TALK TRACK
+Each order belongs to a customer. Order items join orders to products and reference a warehouse. Unique order references limit payments and shipments to at most one per order. A shipment has many tracking events. Not every table appears on this first ERD.
+
+ROMAN URDU PRACTICE
+Foreign key tables ko jorti hai. Unique order_id ki wajah se aik order ki multiple shipment rows nahin banti.
+
+VIVA QUESTION
+Why does the order item store a warehouse reference?
+
+SOURCE
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/backend/app/models.py
+
+=================================================================
+
+SLIDE 22: Database ERD: inventory and planning
+TIME: 30 seconds
+
+ENGLISH TALK TRACK
+The second ERD groups relationships by the shared product and warehouse keys. One product can have balances and demand history at several warehouses. Stock movements explain changes to a balance. Forecast evaluation is stored separately as JSON evidence. This split keeps the schema readable rather than squeezing every relationship into a tiny image.
+
+ROMAN URDU PRACTICE
+Product aur warehouse ki jori se sahi location ka stock aur demand milti hai.
+
+VIVA QUESTION
+Why not store only one stock number on Product?
+
+SOURCE
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/backend/app/models.py
+
+=================================================================
+
+SLIDE 23: End-to-end sequence: order and delivery
+TIME: 35 seconds
+
+ENGLISH TALK TRACK
+Read down the lifelines in time order. First an administrator registers the customer. The order request reaches the API, which validates and commits the linked records. A later staff shipment event causes delivery processing. The final event is a later request, not part of the initial order transaction.
+
+ROMAN URDU PRACTICE
+Sequence diagram waqt ke hisaab se batata hai ke pehle aur baad mein kya hota hai.
+
+VIVA QUESTION
+What if the response is lost after the transaction commits?
+
+SOURCE
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/diagrams/18-end-to-end-sequence-diagram.mmd
+
+=================================================================
+
+SLIDE 24: End-to-end sequence: planning and reports
+TIME: 30 seconds
+
+ENGLISH TALK TRACK
+The analyst imports daily sales separately. FastAPI invokes the forecast component, which reads history and stock, evaluates methods and saves results. Executive reporting then reads business records and returns a defined report.
+
+ROMAN URDU PRACTICE
+Forecast ke liye sales history alag import hoti hai. Report saved records se banti hai.
+
+VIVA QUESTION
+Will creating one order instantly change the trained forecast?
+
+SOURCE
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/backend/app/services/forecasting.py
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/diagrams/18-end-to-end-sequence-diagram.mmd
+
+=================================================================
+
+SLIDE 25: Security architecture and trust boundary
+TIME: 50 seconds
+
+ENGLISH TALK TRACK
+The trust boundary is between the browser and server enforcement. A hidden UI button is not sufficient security. The server checks request limits, token validity, active account, role and record ownership. Business validation and transaction locks protect the write. Audit records support investigation. A signed JWT is not encrypted data.
+
+ROMAN URDU PRACTICE
+Browser par bharosa nahin kiya jata. Backend identity, role aur ownership check karta hai.
+
+VIVA QUESTION
+What if a customer changes the order ID in an API request?
+
+SOURCE
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/backend/app/security.py
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/backend/app/access.py
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/backend/app/main.py
+
+=================================================================
+
+SLIDE 26: Business analytics and technical monitoring
+TIME: 30 seconds
+
+ENGLISH TALK TRACK
+Business analytics explains commerce outcomes. Technical monitoring explains whether the API is responding and how long requests take. A page refresh can generate multiple requests, so request rate is not an order counter. Revenue definitions must distinguish created orders and captured payments.
+
+ROMAN URDU PRACTICE
+Orders ke numbers business dashboard par hain. API ki speed aur errors monitoring par hain.
+
+VIVA QUESTION
+What does a high p95 latency tell you?
+
+SOURCE
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/backend/app/main.py
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/docs/project-report.md
+
+=================================================================
+
+SLIDE 27: Governance and standards considerations
+TIME: 40 seconds
+
+ENGLISH TALK TRACK
+These are the standards and frameworks named in the assignment, grouped as discussion prompts. The prototype considers relevant controls, but it is not certified or fully compliant. Explain one implemented control, its evidence and what remains for each family. AI assistance is allowed under the exam guide but cannot substitute for my reasoning.
+
+ROMAN URDU PRACTICE
+Standards ka naam lena certification nahin. Har standard ke saath apna actual control aur limitation explain karni hai.
+
+VIVA QUESTION
+How can you demonstrate responsible AI use?
+
+SOURCE
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/docs/security-and-standards.md
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/AI_USAGE.md
+
+=================================================================
+
+SLIDE 28: Verification evidence and honest limits
+TIME: 40 seconds
+
+ENGLISH TALK TRACK
+The saved report contains 20 passing backend tests and 89.91 percent line coverage. Important behavioural checks cover concurrency and duplicate requests. Coverage is not proof of correctness. The full OS scan was not completed and production load capacity has not been demonstrated. This slide is dated evidence, not a claim that I reran everything today.
+
+ROMAN URDU PRACTICE
+Test pass honay ka matlab har possible bug khatam nahin. Saved report ki date saaf batani hai.
+
+VIVA QUESTION
+How would you test concurrent orders for the last unit?
+
+SOURCE
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/reports/verification/README.md
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/docs/completion-checklist.md
+
+=================================================================
+
+SLIDE 29: Live demonstration plan
+TIME: 20 seconds
+
+ENGLISH TALK TRACK
+I will record stock, create a two-unit order and show the order ID and charges. The selected warehouse reservation changes immediately. Delivery changes on-hand and reserved stock. A separate cancellation releases stock. I then show a forecast and distinguish analytics from monitoring. The extended portion covers source, API, SQL, test reports and repository review. No upload is performed automatically.
+
+ROMAN URDU PRACTICE
+Pehle actual stock likhein, phir order karein aur numbers compare karein. Sir ko action ke baad result zaroor dikhayein.
+
+VIVA QUESTION
+What will you do if the application fails during the demo?
+
+SOURCE
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/docs/demo-script.md
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/docs/requirements-traceability.md
+
+=================================================================
+
+SLIDE 30: Future production architecture
+TIME: 40 seconds
+
+ENGLISH TALK TRACK
+A future internet deployment would add TLS, stronger identity and secret management, restricted data access and tested backups. If measurement shows forecasting blocks the API, move it behind a queue to workers. Replicas alone do not solve overselling: database concurrency controls still matter. These are proposals, not implemented services.
+
+ROMAN URDU PRACTICE
+Yeh future design hai. Current project ko cloud production system keh kar present nahin karna.
+
+VIVA QUESTION
+How would you redesign for a much larger marketplace?
+
+SOURCE
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/docs/architecture.md
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/docs/completion-checklist.md
+
+=================================================================
+
+SLIDE 31: Conclusion
+TIME: 25 seconds
+
+ENGLISH TALK TRACK
+GlobalCommerce connects the core commerce workflow in one local proof of concept. Orders and stock share consistent records, logistics gives operational history and forecasting supports human planning. The next stage is stronger security, real integrations and measured scaling. Thank you. I welcome your questions.
+
+ROMAN URDU PRACTICE
+Aakhir mein teen outcomes yaad dilayein: stock consistency, delivery visibility aur demand planning. Phir questions invite karein.
+
+VIVA QUESTION
+Which limitation would you address first, and why?
+
+SOURCE
+C:/Users/HP/Documents/Codex/2026-08-16/i/outputs/globalcommerce-enterprise-platform/docs/project-report.md
