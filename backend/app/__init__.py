@@ -1,2 +1,0 @@
-"""GlobalCommerce modular FastAPI application."""
-
