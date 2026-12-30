@@ -45,12 +45,7 @@ The client runs products, merchants, warehouses, logistics and analytics on **se
 - **Monitoring:** Prometheus, Grafana
 - **Version control:** Git, GitHub
 
-## 5. Key results (recorded 6 September 2026)
-
-- **Forecasting:** Random Forest **MAE 1.287 vs 1.5** for the weekly baseline (RMSE 1.453). Trained on 96 days, tested on 24 holdout days, one synthetic series.
-- **Testing:** **20 backend tests passed, 89.91% line coverage**. Tests include duplicate retries, competing stock orders, repeated delivery and a backup restore.
-
-## 6. Running locally
+## 5. Running locally
 
 Requirements: Docker Desktop, 8 GB RAM minimum (16 GB recommended). No GPU needed.
 
@@ -67,7 +62,7 @@ Default local addresses:
 | Grafana | http://localhost:3001 |
 | Prometheus | http://localhost:9090 |
 
-## 7. Honest limits
+## 6. Honest limits
 
 - **Synthetic data** and **simulated payments and carriers** only.
 - One synthetic forecast series; this shows the method works, not commercial accuracy.
@@ -75,6 +70,6 @@ Default local addresses:
 - No load test. Commercial savings have not been measured.
 - Standards (ISO/IEC 27001, NIST, OWASP and others) are used as design guides. The prototype is **not certified**.
 
-## 8. Future work
+## 7. Future work
 
 Multiple currencies, regional warehouses, AI-driven pricing, international fulfilment centres, TLS gateway with web application firewall, managed database with backups, job queue for forecasting, real payment and carrier integrations, MFA and secret management.
