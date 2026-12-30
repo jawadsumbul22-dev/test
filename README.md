@@ -1,104 +1,65 @@
-# GlobalCommerce Enterprise Platform
+GlobalCommerce: Enterprise Cross-Border Digital Commerce Platform
 
-A local assessment proof of concept for an enterprise cross-border digital marketplace. The platform integrates merchant governance, product and warehouse inventory, international order processing, simulated payments, logistics visibility, AI-assisted demand forecasting, and executive commerce analytics.
+Student: Jawad Ahmad
+Programme: Diploma in Artificial Intelligence Operations (EduQual Level 6), Al Nafi
+Assessment: Enterprise Capstone Project 21, oral presentation and viva
+Client (fictional): GlobalCommerce Marketplace International
 
-Start with [START_HERE.md](START_HERE.md) for the final report, 19-slide presentation, demonstration script, diagrams and verification evidence. Use files containing **Final** rather than the earlier draft artifacts. Nothing has been uploaded to GitHub. Remaining verification limitations are recorded in [the completion checklist](docs/completion-checklist.md).
+1. What this project is?
 
-**Student:** Jawad Ahmad  
-**Qualification:** EduQual Level 6 Diploma in Artificial Intelligence Operations  
-**Assessment client:** GlobalCommerce Marketplace International (fictional)
+A working proof of concept of an enterprise platform for a cross-border online marketplace. It replaces disconnected systems with one platform for marketplace management, inventory, international orders, logistics tracking, AI demand forecasting and executive reporting.
 
-## What is working
+Everything is simulated: customers, products, payments, carriers and stock. No real money, personal data or external services are used.
 
-- JWT authentication and role-based access for administrators, merchants, customers, warehouse, logistics, and analyst roles.
-- Merchant registration, verification status, customer accounts, product catalogue, and marketplace statistics.
-- Three simulated regional warehouses with stock balances, reservations, movement history, and low-stock controls.
-- Transactional international checkout with idempotency, warehouse assignment, inventory locking, simulated exchange rates, shipping, duty, tax, and payment authorization.
-- Shipment creation and auditable progression through picked, in transit, customs clearance, out for delivery, delivered, and delayed states.
-- CPU Random Forest versus weekly-baseline forecasting with lag features, chronological holdout validation, MAE/RMSE, illustrative uncertainty ranges, safety stock, and replenishment recommendations.
-- Unified bento-grid command center combining executive commerce KPIs, inventory risk, logistics activity, forecast signals, and selected Prometheus service-health metrics, with Grafana available for detailed investigation.
-- Unit/integration workflow tests, GitHub-ready quality workflow, Postman collection, and all 18 required editable diagrams.
+2. The business problem?
 
-## Quick start on Windows 10
+The client runs products, merchants, warehouses, logistics and analytics on separate systems. This causes:
 
-Requirements: Docker Desktop using Linux containers, Docker Compose, 16 GB RAM, and approximately 12 GB free disk space.
+poor inventory visibility
+delayed order fulfilment
+overstocking and stock shortages
+slow merchant onboarding
+limited executive reporting
+an inconsistent customer experience
+3. What the platform does
+Module	What it does
+1. Marketplace and merchants	Merchant registration, administrator verification, role-based access. Only verified merchants' active products can be ordered.
+2. Product, inventory and warehouse	Stock receipts, reservations, deliveries and counts. Every stock change writes a movement record. Available stock = on hand minus reserved.
+3. Orders and logistics	One locked transaction validates the customer, reserves stock, picks one warehouse and saves the order, payment and shipment together. Shipments move only through allowed stages with tracking history.
+4. AI demand forecasting	Compares a Random Forest model with a repeat-last-week baseline on past sales, then suggests replenishment. A person approves any action.
+5. Executive dashboard	Reports, CSV export and Grafana monitoring.
+4. Technology
+Backend: Python, FastAPI (OpenAPI / Swagger UI documentation)
+Frontend: React
+Database and cache: PostgreSQL, Redis (rate-limit counters)
+Machine learning: pandas, NumPy, scikit-learn
+Security: JWT authentication, role and record-ownership checks, rate limiting
+Deployment: Docker, Docker Compose (one bridge network, ports bound to localhost)
+Monitoring: Prometheus, Grafana
+Version control: Git, GitHub
+5. Key results (recorded 6 September 2026)
+Forecasting: Random Forest MAE 1.287 vs 1.5 for the weekly baseline (RMSE 1.453). Trained on 96 days, tested on 24 holdout days, one synthetic series.
+Testing: 20 backend tests passed, 89.91% line coverage. Tests include duplicate retries, competing stock orders, repeated delivery and a backup restore.
+6. Running locally
 
-```powershell
-powershell -ExecutionPolicy Bypass -File .\scripts\start-local.ps1
-```
+Requirements: Docker Desktop, 8 GB RAM minimum (16 GB recommended). No GPU needed.
 
-Open:
+bash
+docker compose up --build
 
-After source changes, add `-Rebuild` to the startup command. Normal startup reuses local images and preserves database volumes. The command above works from Command Prompt or PowerShell.
+Default local addresses:
 
-| Service | Address | Credentials |
-|---|---|---|
-| GlobalCommerce UI | http://localhost:3000 | `admin@globalcommerce.local` / `Admin123!` |
-| API documentation | http://localhost:8000/docs | Use the UI-issued JWT or OAuth2 login |
-| Grafana | http://localhost:3001 | `admin` / `admin` |
-| Prometheus | http://localhost:9090 | None in the local environment |
+Service	Address
+React console	http://localhost:3000
+API and Swagger docs	http://localhost:8000/docs
+Grafana	http://localhost:3001
+Prometheus	http://localhost:9090
+7. Honest limits
+Synthetic data and simulated payments and carriers only.
+One synthetic forecast series; this shows the method works, not commercial accuracy.
+Local HTTP prototype: no TLS, no MFA, demo secrets must be replaced.
+No load test. Commercial savings have not been measured.
+Standards (ISO/IEC 27001, NIST, OWASP and others) are used as design guides. The prototype is not certified.
+8. Future work
 
-Stop without deleting data:
-
-```powershell
-.\scripts\stop-local.ps1
-```
-
-Reset only this project's Docker volumes and restore the deterministic demo data:
-
-```powershell
-.\scripts\reset-demo.ps1
-```
-
-## Demonstration journey
-
-1. Sign in as the local administrator.
-2. Review the verified merchant and international customer.
-3. Inspect products and stock across Dubai, London, and Karachi.
-4. Create a GBP order for a UK destination.
-5. Explain the landed-cost calculation and transactional inventory reservation.
-6. Advance the shipment through the logistics lifecycle.
-7. Run the seven-day forecast and inspect replenishment risk.
-8. Show executive KPIs, Swagger/OpenAPI, Prometheus, and Grafana.
-
-## Architecture choice
-
-The project uses a **modular monolith** rather than many microservices. This preserves enterprise module boundaries while remaining reliable on an 8-16 GB assessment laptop. FastAPI modules share one PostgreSQL database and can later be separated behind events or APIs when scale, independent deployment, or team ownership justifies the operational cost.
-
-```text
-React console
-    |
-FastAPI modular application
-    |-- Marketplace and merchant management
-    |-- Catalogue, inventory, and warehouse management
-    |-- International orders and logistics
-    |-- AI-assisted forecasting
-    `-- Executive analytics
-    |
-PostgreSQL + Redis + Prometheus/Grafana
-```
-
-## Repository map
-
-```text
-backend/          FastAPI application, domain models, services, and tests
-frontend/         React/Vinext operations console
-infrastructure/   Prometheus and Grafana provisioning
-diagrams/         All 18 editable Mermaid diagram sources
-docs/             Architecture, guides, report source, demo, and viva material
-postman/          Executable API demonstration collection
-scripts/          Windows preflight, start, stop, reset, and test commands
-reports/          Generated test, model, and security evidence
-```
-
-## Responsible AI boundary
-
-Forecast output is decision support, not an autonomous purchasing instruction. Every recommendation displays its demand basis, available stock, safety-stock logic, model error, and limitations. Operational implementation requires human validation. Development-assistance disclosure is maintained in [AI_USAGE.md](AI_USAGE.md).
-
-## Assumptions
-
-- Customers, merchants, products, exchange rates, payments, duties, shipments, and sales histories are simulated.
-- The local environment uses HTTP; a real deployment requires TLS, managed secrets, backups, and protected monitoring access.
-- Currency conversion is a deterministic demo snapshot, not a financial-market feed.
-- Duty and tax calculations demonstrate orchestration only and are not legal or customs advice.
-- The proof of concept demonstrates enterprise design but does not execute five million real daily transactions.
+Multiple currencies, regional warehouses, AI-driven pricing, international fulfilment centres, TLS gateway with web application firewall, managed database with backups, job queue for forecasting, real payment and carrier integrations, MFA and secret management.
